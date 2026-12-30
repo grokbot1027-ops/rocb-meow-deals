@@ -48,7 +48,7 @@
         "url": "https://www.hsbc.com.hk/content/dam/hsbc/hk/docs/credit-cards/offers/welcome-terms-and-conditions.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -109,7 +109,7 @@
         "url": "https://www.hsbc.com.hk/content/dam/hsbc/hk/tc/docs/credit-cards/offers/welcome-terms-and-conditions.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": {
@@ -230,7 +230,7 @@
         "url": "https://www.hsbc.com.hk/content/dam/hsbc/hk/docs/credit-cards/offers/welcome-terms-and-conditions.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -297,7 +297,7 @@
         "url": "https://www.hsbc.com.hk/content/dam/hsbc/hk/docs/credit-cards/everymile/everymile-rewards-scheme-travel-benefits.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -355,7 +355,7 @@
         "url": "https://www.hsbc.com.hk/content/dam/hsbc/hk/tc/docs/credit-cards/offers/welcome-terms-and-conditions.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -436,7 +436,7 @@
         "url": "https://www.hsbc.com.hk/zh-hk/help/faq/credit-cards/rewards/"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": {
@@ -987,6 +987,658 @@
     "merchant_list_url": "https://www.hsbc.com.hk/zh-hk/credit-cards/rewards/your-choice/"
   },
   {
+    "id": "hsbc-vs-rewards-2027",
+    "bank": "滙豐 HSBC",
+    "bank_key": "hsbc",
+    "issuer_type": "銀行",
+    "card": "滙豐 Visa Signature 卡",
+    "card_id": "hsbc-vs",
+    "card_type": "現金回贈卡",
+    "offer_type": "簽賬回贈",
+    "title": "2027 最紅自主獎賞自選類別最高 2.4%",
+    "categories": [
+      "現金回贈",
+      "餐飲",
+      "海外",
+      "超市",
+      "交通",
+      "內地／澳門",
+      "日本",
+      "電子產品",
+      "購物",
+      "生活"
+    ],
+    "summary_zh": "2027年1月1日至12月31日：「最紅自主獎賞」5 大類別（賞滋味、賞世界、賞享受、賞家居、賞購物）：將額外 5X 全部放喺自選類別就有 2.4%（0.4% 基本 + 2%）；冇揀嘅類別同其他簽賬基本回贈 0.4%。",
+    "key_terms": [
+      "5 大類別：賞滋味、賞世界、賞享受、賞家居、賞購物（官方條款第 5 條）",
+      "基本 1X =「獎賞錢」$1／HK$250（0.4%）；額外 5X = 2%",
+      "電子錢包（包括增值）、八達通／儲值卡增值、經滙豐網上／手機理財繳費、分期計劃月供等唔計（條款第 26 條）",
+      "滙豐 Red、EveryMile、HSBC Privé 及公司卡等不適用",
+      "登記後三個工作天內開始獲享額外「獎賞錢」；登記後唔可以更改類別及倍數分配",
+      "此項只列 2027 最紅自主獎賞本身嘅回贈；其他卡種專屬獎賞請睇該卡產品頁"
+    ],
+    "caps": "額外「獎賞錢」只計每年首 HK$100,000 合資格簽賬（即最多額外 $2,000「獎賞錢」）；5X 可以分開放唔同類別，登記後唔可以更改",
+    "validity_text": "2027年1月1日至2027年12月31日（登記期 2027年1月1日至2027年10月31日）",
+    "start_date": "2027-01-01",
+    "expiry_date": "2027-12-31",
+    "rebate_pct": 2.4,
+    "hkd_per_mile": null,
+    "welcome_value_hkd": null,
+    "welcome_miles": null,
+    "min_spend_hkd": null,
+    "annual_fee_hkd": 2000,
+    "annual_fee_note": "首兩年免年費（迎新條款）",
+    "fx_fee_pct": 1.95,
+    "requires_registration": true,
+    "source_url": "https://www.hsbc.com.hk/zh-hk/credit-cards/rewards/your-choice/",
+    "source_label": "滙豐「最紅自主獎賞」官方頁",
+    "extra_sources": [
+      {
+        "label": "2027「最紅自主獎賞」條款及細則（PDF）",
+        "url": "https://www.hsbc.com.hk/content/dam/hsbc/hk/tc/docs/credit-cards/rewards/2027-red-hot-rewards-of-your-choice-terms-and-conditions.pdf"
+      },
+      {
+        "label": "最紅自主獎賞英文版商戶名單",
+        "url": "https://www.hsbc.com.hk/credit-cards/rewards/your-choice/"
+      }
+    ],
+    "last_checked": "2026-12-31",
+    "added_date": "2026-12-31",
+    "source_type": "official",
+    "cat_rates": {
+      "餐飲": 2.4,
+      "海外": 2.4,
+      "日本": 2.4,
+      "內地／澳門": 2.4,
+      "生活": 2.4,
+      "交通": 2.4,
+      "超市": 2.4,
+      "電子產品": 2.4,
+      "購物": 2.4
+    },
+    "rebate_cap_hkd": null,
+    "cap_period": null,
+    "min_spend_for_rate_hkd": null,
+    "registration_method": "app",
+    "registration_app": "滙豐 Reward+",
+    "registration_url": "https://www.hsbc.com.hk/zh-hk/forms/red-hot-rewards-of-your-choice/",
+    "registration_deadline": "2027-10-31",
+    "registration_note_zh": "📱 2027年「最紅自主獎賞」由 1/1/2027 起至 31/10/2027，喺滙豐 Reward+ App 或滙豐網頁登記；登記後三個工作天內開始獲享額外「獎賞錢」",
+    "registration_confirmed": true,
+    "reward_categories": [
+      {
+        "name": "賞滋味",
+        "name_en": "Dining",
+        "site_cats": [
+          "餐飲"
+        ],
+        "rate_pct": 2.4,
+        "rate_note": "揀咗（5X 全放呢類）：2.4%｜冇揀：0.4%",
+        "desc": "香港餐廳及食肆簽賬（按 Visa／Mastercard／銀聯商戶編號）；酒席宴會、私人宴會、包場，以及酒店／百貨公司／會所內餐飲除外",
+        "merchants": null,
+        "requires_choice": true,
+        "rate_if_not_chosen_pct": 0.4,
+        "merchants_en": null
+      },
+      {
+        "name": "賞世界",
+        "name_en": "Overseas & Mainland China",
+        "site_cats": [
+          "海外",
+          "日本",
+          "內地／澳門"
+        ],
+        "rate_pct": 2.4,
+        "rate_note": "揀咗（5X 全放呢類）：2.4%｜冇揀：0.4%",
+        "desc": "海外、中國內地及澳門簽賬；喺香港或以港幣進行嘅簽賬唔計",
+        "merchants": null,
+        "requires_choice": true,
+        "rate_if_not_chosen_pct": 0.4,
+        "merchants_en": null
+      },
+      {
+        "name": "賞享受",
+        "name_en": "Lifestyle",
+        "site_cats": [
+          "生活",
+          "交通"
+        ],
+        "rate_pct": 2.4,
+        "rate_note": "揀咗（5X 全放呢類）：2.4%｜冇揀：0.4%",
+        "desc": "指定商戶：健身中心、電影院、娛樂消閒、旅行社、個人保健、交通運輸（只限名單上商戶嘅香港分店）",
+        "merchants": {
+          "健身中心": [
+            "24/7 FITNESS",
+            "Be Earth",
+            "Gym Town Fitness",
+            "匹旦",
+            "PURE Group",
+            "Snap Fitness",
+            "Square Fitness",
+            "Stackd Pickleball"
+          ],
+          "電影院": [
+            "CGV Cinemas",
+            "英皇戲院",
+            "Festival Grand Cinema",
+            "康怡戲院",
+            "皇室戲院",
+            "K11 Art House",
+            "MCL 院線",
+            "Movie Town",
+            "STAR Cinema"
+          ],
+          "娛樂消閒": [
+            "焙著你烘焙",
+            "購票通",
+            "太古城中心冰上皇宮",
+            "EF English Centers",
+            "青苗琴行",
+            "快達票",
+            "KKBOX",
+            "KKTix",
+            "Moov",
+            "Neway CEO Karaoke",
+            "康體通",
+            "通利琴行"
+          ],
+          "旅行社": [
+            "hutchgo",
+            "KKDay",
+            "Klook",
+            "美麗華旅遊",
+            "新華旅遊",
+            "Trip.com",
+            "永安旅遊",
+            "油麻地旅遊"
+          ],
+          "個人保健": [
+            "ACME WELLNESS Hong Kong",
+            "Anhao Wellness",
+            "ASAP | Alternate Sauna And Plunge",
+            "°CRYO HONG KONG",
+            "FLOAT CO",
+            "沐館",
+            "Revive Spa & Holistic Wellness",
+            "Sense of Touch",
+            "Senses Studio",
+            "靜",
+            "日月按摩",
+            "The Ceremony Wellness Club",
+            "The Ice Bath Club",
+            "TONI&GUY HONG KONG",
+            "梔 Zi Massage & Wellness"
+          ],
+          "交通運輸": [
+            "加德士",
+            "城巴",
+            "ESSO",
+            "易通行",
+            "香港電車",
+            "九巴",
+            "MTR",
+            "PIT",
+            "Shell",
+            "Shell Recharge",
+            "SINOPEC",
+            "Tesla"
+          ]
+        },
+        "requires_choice": true,
+        "rate_if_not_chosen_pct": 0.4,
+        "merchants_en": {
+          "Fitness": [
+            "24/7 FITNESS",
+            "Be Earth",
+            "Gym Town Fitness",
+            "PICK POP",
+            "PURE Group",
+            "Snap Fitness",
+            "Square Fitness",
+            "Stackd Pickleball"
+          ],
+          "Cinemas": [
+            "CGV Cinemas",
+            "Emperor Cinemas",
+            "Festival Grand Cinema",
+            "Grand Kornhill Cinema",
+            "Grand Windsor Cinema",
+            "K11 Art House",
+            "MCL Cinemas",
+            "Movie Town",
+            "STAR Cinema"
+          ],
+          "Entertainment": [
+            "bakebe",
+            "Cityline (Hong Kong) Limited",
+            "Cityplaza Ice Palace",
+            "EF English Centers",
+            "Greenery Music",
+            "HKTicketing",
+            "KKBOX",
+            "KKTix",
+            "Moov",
+            "Neway CEO Karaoke",
+            "SmartPlay",
+            "Tom Lee Music"
+          ],
+          "Travel Agents": [
+            "hutchgo",
+            "KKDay",
+            "Klook",
+            "Miramar Travel",
+            "Sunflower Travel",
+            "Trip.com",
+            "Wing On Travel",
+            "YMT Travel"
+          ],
+          "Personal Wellness": [
+            "ACME WELLNESS Hong Kong",
+            "Anhao Wellness",
+            "ASAP | Alternate Sauna And Plunge",
+            "°CRYO HONG KONG",
+            "FLOAT CO",
+            "Moood Massage",
+            "Revive Spa & Holistic Wellness",
+            "Sense of Touch",
+            "Senses Studio",
+            "shh massage",
+            "Sun and Moon Massage",
+            "The Ceremony Wellness Club",
+            "The Ice Bath Club",
+            "TONI&GUY HONG KONG",
+            "Zi Massage & Wellness"
+          ],
+          "Transportation": [
+            "Caltex",
+            "Citybus",
+            "ESSO",
+            "HKeToll",
+            "HK Tramways",
+            "KMB",
+            "MTR",
+            "PIT",
+            "Shell",
+            "Shell Recharge",
+            "SINOPEC",
+            "Tesla"
+          ]
+        }
+      },
+      {
+        "name": "賞家居",
+        "name_en": "Home",
+        "site_cats": [
+          "超市",
+          "電子產品",
+          "生活"
+        ],
+        "rate_pct": 2.4,
+        "rate_note": "揀咗（5X 全放呢類）：2.4%｜冇揀：0.4%",
+        "desc": "指定商戶：超級市場、家居用品、電器、電訊公司、寵物護理（只限名單上商戶嘅香港分店）；電訊公司：用滙豐普通卡、滙豐金卡及滙豐銀聯雙幣信用卡網上繳費唔計",
+        "merchants": {
+          "超級市場": [
+            "759阿信屋",
+            "Big C",
+            "日記士多",
+            "Don Don Donki",
+            "大生生活超市",
+            "新鮮生活",
+            "GreenPrice",
+            "本灣水產",
+            "百佳超級市場",
+            "FUSION",
+            "TASTE",
+            "TASTE x FRESH",
+            "INTERNATIONAL",
+            "food le parc",
+            "GOURMET",
+            "GREAT FOOD HALL",
+            "多來買"
+          ],
+          "家居用品": [
+            "at.home",
+            "生活提案",
+            "生活工房",
+            "Jakewell",
+            "JHC真好城",
+            "KeyChain",
+            "生活館",
+            "生活廊",
+            "蓆夢思",
+            "歐化寶",
+            "歐化傢俬"
+          ],
+          "電器": [
+            "生活影音",
+            "百老滙",
+            "BRUNO",
+            "中原電器",
+            "豐澤",
+            "J SELECT",
+            "人気电器店",
+            "Panasonic陳列室",
+            "Price網購",
+            "三星",
+            "蘇寧",
+            "偉明電業",
+            "惠而浦網上商店W-Mall",
+            "衛訊",
+            "友和 YOHO"
+          ],
+          "電訊公司": [
+            "1O1O",
+            "3香港",
+            "3SUPREME",
+            "csl",
+            "Club Sim",
+            "HKT 家居電話",
+            "MO+",
+            "網上行",
+            "Now TV",
+            "SmarTone"
+          ],
+          "寵物護理": [
+            "犬家莊",
+            "寵物健康工房",
+            "樂高寵物",
+            "寵寵線",
+            "PETAMO",
+            "Petmium寵物百貨",
+            "PETSCO",
+            "寵物網",
+            "柏靈頓獸醫寵物用品",
+            "Q-Pets",
+            "紅蘿蔔",
+            "The Dog’s Garden",
+            "Three Little Meow"
+          ]
+        },
+        "requires_choice": true,
+        "rate_if_not_chosen_pct": 0.4,
+        "merchants_en": {
+          "Supermarkets": [
+            "759 Store",
+            "Big C",
+            "Day Day Store",
+            "Don Don Donki",
+            "DS GROCERIES",
+            "FRESH",
+            "GreenPrice",
+            "Hong Kong Flavour",
+            "PARKnSHOP",
+            "FUSION",
+            "TASTE",
+            "TASTE x FRESH",
+            "INTERNATIONAL",
+            "food le parc",
+            "GOURMET",
+            "GREAT FOOD HALL",
+            "$mart"
+          ],
+          "Home and Furniture": [
+            "at.home",
+            "City Life",
+            "Home+ By Ella",
+            "Jakewell",
+            "Japan Home Centre (JHC)",
+            "KeyChain",
+            "Life Kan",
+            "Life@HOME",
+            "SIMMONS",
+            "Ulfenbo",
+            "Ulferts"
+          ],
+          "Electronic Appliances": [
+            "AV Life",
+            "BROADWAY",
+            "BRUNO",
+            "Chung Yuen Electrical",
+            "FORTRESS",
+            "J SELECT",
+            "Ninki Denki",
+            "Panasonic Showroom",
+            "Price.com.hk",
+            "Samsung",
+            "Suning",
+            "Wai Ming Electrical",
+            "Whirlpool Official Online Store W-Mall",
+            "Wilson Communications",
+            "YOHO"
+          ],
+          "Telecom Companies": [
+            "1O1O",
+            "3HK",
+            "3SUPREME",
+            "csl",
+            "Club Sim",
+            "HKT HOME PHONE",
+            "MO+",
+            "NETVIGATOR",
+            "Now TV",
+            "SmarTone"
+          ],
+          "Pet Care": [
+            "DoggyHouse",
+            "Fovever Pets",
+            "Logo Pet",
+            "Pet Line",
+            "PETAMO",
+            "Petmium Superstore",
+            "PETSCO",
+            "PetsOrder",
+            "Pettington",
+            "Q-Pets",
+            "Red Carrot",
+            "The Dog’s Garden",
+            "Three Little Meow"
+          ]
+        }
+      },
+      {
+        "name": "賞購物",
+        "name_en": "Shopping",
+        "site_cats": [
+          "購物"
+        ],
+        "rate_pct": 2.4,
+        "rate_note": "揀咗（5X 全放呢類）：2.4%｜冇揀：0.4%",
+        "desc": "指定商戶：百貨公司、書店、潮流服飾／配件、護膚美妝、保健護理、其他（只限名單上商戶嘅香港分店，百貨公司專櫃及特賣場除外）",
+        "merchants": {
+          "百貨公司": [
+            "AEON",
+            "AEON STYLE",
+            "AEON SUPERMARKET",
+            "APITA",
+            "中藝（香港）",
+            "C生活",
+            "千色Citistore",
+            "city'super",
+            "city'super neighbourhood",
+            "city'super LOG-ON",
+            "HKTVmall",
+            "HARVEY NICHOLS",
+            "Living PLAZA by AEON",
+            "LOG-ON",
+            "MARKS & SPENCER",
+            "Mono Mono",
+            "先施百貨",
+            "崇光百貨",
+            "UNY 生活創富",
+            "永安百貨",
+            "一田"
+          ],
+          "書店": [
+            "中華書局",
+            "誠品書店",
+            "三聯書店",
+            "商務印書館"
+          ],
+          "潮流服飾 / 配件": [
+            "7 For All Mankind",
+            "agnès b.",
+            "BIRKENSTOCK",
+            "Brooks Brothers",
+            "Club Monaco",
+            "Columbia",
+            "Crocs",
+            "DECATHLON",
+            "ECCO",
+            "eGG Optical Boutique",
+            "Go Wild",
+            "GU",
+            "MISCH MASCH",
+            "NICAL",
+            "眼鏡88",
+            "ORiental Traffic",
+            "WA ORiental Traffic",
+            "ROCKPORT",
+            "SKECHERS",
+            "SPORT b.",
+            "Teva",
+            "Theory",
+            "TWIST",
+            "UGG",
+            "ZALORA",
+            "Zoff"
+          ],
+          "護膚美妝": [
+            "@cosme STORE",
+            "BEAUTY AVENUE",
+            "法國嬌蘭",
+            "IPSA",
+            "JOYCE BEAUTY",
+            "mtm labo",
+            "TIME by mtm labo",
+            "SPA by mtm labo",
+            "NARS",
+            "莎莎",
+            "Serge Lutens",
+            "SHISEIDO",
+            "雪花秀"
+          ],
+          "保健護理": [
+            "南北行",
+            "OSIM",
+            "OTO",
+            "SLOWOOD",
+            "維特健靈",
+            "位元堂",
+            "屈臣氏"
+          ],
+          "其他": [
+            "Afterschool",
+            "agnes b. FLEURISTE",
+            "Cantevole",
+            "CASETiFY",
+            "La Bohéme",
+            "ROYCE'",
+            "玩具“反”斗城",
+            "屈臣氏酒窖"
+          ]
+        },
+        "requires_choice": true,
+        "rate_if_not_chosen_pct": 0.4,
+        "merchants_en": {
+          "Department Store": [
+            "AEON",
+            "AEON STYLE",
+            "AEON SUPERMARKET",
+            "APITA",
+            "Chinese Arts & Crafts (H.K.)",
+            "Citilife",
+            "Citistore",
+            "city'super",
+            "city'super neighbourhood",
+            "city'super LOG-ON",
+            "HARVEY NICHOLS",
+            "HKTVmall",
+            "Living PLAZA by AEON",
+            "LOG-ON",
+            "MARKS & SPENCER",
+            "Mono Mono",
+            "Sincere Department Store",
+            "SOGO",
+            "UNY",
+            "Wing On Department Stores / Wing On Plus",
+            "YATA"
+          ],
+          "Bookstores": [
+            "Chung Hwa Book",
+            "eslite bookstore",
+            "Joint Publishing",
+            "The Commercial Press"
+          ],
+          "Fashion / Accessories": [
+            "7 For All Mankind",
+            "agnès b.",
+            "BIRKENSTOCK",
+            "Brooks Brothers",
+            "Club Monaco",
+            "Columbia",
+            "Crocs",
+            "DECATHLON",
+            "ECCO",
+            "eGG Optical Boutique",
+            "Go Wild",
+            "GU",
+            "MISCH MASCH",
+            "NICAL",
+            "OPTICAL 88",
+            "ORiental Traffic",
+            "WA ORiental Traffic",
+            "ROCKPORT",
+            "SKECHERS",
+            "SPORT b.",
+            "Teva",
+            "Theory",
+            "TWIST",
+            "UGG",
+            "ZALORA",
+            "Zoff"
+          ],
+          "Beauty": [
+            "@cosme STORE",
+            "BEAUTY AVENUE",
+            "GUERLAIN",
+            "IPSA",
+            "JOYCE BEAUTY",
+            "mtm labo",
+            "TIME by mtm labo",
+            "SPA by mtm labo",
+            "NARS",
+            "Sa Sa",
+            "Serge Lutens",
+            "SHISEIDO",
+            "Sulwhasoo"
+          ],
+          "Wellness Grocery": [
+            "Nam Pei Hong",
+            "OSIM",
+            "OTO",
+            "SLOWOOD",
+            "Vita Green",
+            "Wai Yuen Tong",
+            "Watsons"
+          ],
+          "Others": [
+            "Afterschool",
+            "agnes b. FLEURISTE",
+            "Cantevole",
+            "CASETiFY",
+            "La Bohéme",
+            "ROYCE'",
+            "Toys\"R\"Us",
+            "Watson's Wine"
+          ]
+        }
+      }
+    ],
+    "merchant_list_url": "https://www.hsbc.com.hk/zh-hk/credit-cards/rewards/your-choice/",
+    "promo_url": "https://www.hsbc.com.hk/zh-hk/credit-cards/rewards/your-choice/",
+    "changes": null
+  },
+  {
     "id": "hsbc-easy-welcome",
     "bank": "滙豐 HSBC",
     "bank_key": "hsbc",
@@ -1026,7 +1678,7 @@
         "url": "https://www.hsbc.com.hk/zh-hk/credit-cards/rewards/your-choice/"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -1098,7 +1750,7 @@
         "url": "https://www.hsbc.com.hk/zh-hk/help/faq/credit-cards/rewards/"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": {
@@ -1649,6 +2301,657 @@
     "merchant_list_url": "https://www.hsbc.com.hk/zh-hk/credit-cards/rewards/your-choice/"
   },
   {
+    "id": "hsbc-easy-rewards-2027",
+    "bank": "滙豐 HSBC",
+    "bank_key": "hsbc",
+    "issuer_type": "銀行",
+    "card": "滙豐 easy 信用卡",
+    "card_id": "hsbc-easy",
+    "card_type": "現金回贈卡",
+    "offer_type": "簽賬回贈",
+    "title": "2027 最紅自主獎賞自選類別最高 2.4%",
+    "categories": [
+      "現金回贈",
+      "餐飲",
+      "海外",
+      "超市",
+      "交通",
+      "內地／澳門",
+      "日本",
+      "電子產品",
+      "購物",
+      "生活"
+    ],
+    "summary_zh": "2027年1月1日至12月31日：「最紅自主獎賞」5 大類別（賞滋味、賞世界、賞享受、賞家居、賞購物）：將額外 5X 全部放喺自選類別就有 2.4%（0.4% 基本 + 2%）；冇揀嘅類別同其他簽賬基本回贈 0.4%。",
+    "key_terms": [
+      "5 大類別：賞滋味、賞世界、賞享受、賞家居、賞購物（官方條款第 5 條）",
+      "基本 1X =「獎賞錢」$1／HK$250（0.4%）；額外 5X = 2%",
+      "電子錢包（包括增值）、八達通／儲值卡增值、經滙豐網上／手機理財繳費、分期計劃月供等唔計（條款第 26 條）",
+      "滙豐 Red、EveryMile、HSBC Privé 及公司卡等不適用",
+      "登記後三個工作天內開始獲享額外「獎賞錢」；登記後唔可以更改類別及倍數分配"
+    ],
+    "caps": "額外「獎賞錢」只計每年首 HK$100,000 合資格簽賬（即最多額外 $2,000「獎賞錢」）；5X 可以分開放唔同類別，登記後唔可以更改",
+    "validity_text": "2027年1月1日至2027年12月31日（登記期 2027年1月1日至2027年10月31日）",
+    "start_date": "2027-01-01",
+    "expiry_date": "2027-12-31",
+    "rebate_pct": 2.4,
+    "hkd_per_mile": null,
+    "welcome_value_hkd": null,
+    "welcome_miles": null,
+    "min_spend_hkd": null,
+    "annual_fee_hkd": 1800,
+    "annual_fee_note": "首兩年免年費（迎新條款）",
+    "fx_fee_pct": 1.95,
+    "requires_registration": true,
+    "source_url": "https://www.hsbc.com.hk/zh-hk/credit-cards/rewards/your-choice/",
+    "source_label": "滙豐「最紅自主獎賞」官方頁",
+    "extra_sources": [
+      {
+        "label": "2027「最紅自主獎賞」條款及細則（PDF）",
+        "url": "https://www.hsbc.com.hk/content/dam/hsbc/hk/tc/docs/credit-cards/rewards/2027-red-hot-rewards-of-your-choice-terms-and-conditions.pdf"
+      },
+      {
+        "label": "最紅自主獎賞英文版商戶名單",
+        "url": "https://www.hsbc.com.hk/credit-cards/rewards/your-choice/"
+      }
+    ],
+    "last_checked": "2026-12-31",
+    "added_date": "2026-12-31",
+    "source_type": "official",
+    "cat_rates": {
+      "餐飲": 2.4,
+      "海外": 2.4,
+      "日本": 2.4,
+      "內地／澳門": 2.4,
+      "生活": 2.4,
+      "交通": 2.4,
+      "超市": 2.4,
+      "電子產品": 2.4,
+      "購物": 2.4
+    },
+    "rebate_cap_hkd": null,
+    "cap_period": null,
+    "min_spend_for_rate_hkd": null,
+    "registration_method": "app",
+    "registration_app": "滙豐 Reward+",
+    "registration_url": "https://www.hsbc.com.hk/zh-hk/forms/red-hot-rewards-of-your-choice/",
+    "registration_deadline": "2027-10-31",
+    "registration_note_zh": "📱 2027年「最紅自主獎賞」由 1/1/2027 起至 31/10/2027，喺滙豐 Reward+ App 或滙豐網頁登記；登記後三個工作天內開始獲享額外「獎賞錢」",
+    "registration_confirmed": true,
+    "reward_categories": [
+      {
+        "name": "賞滋味",
+        "name_en": "Dining",
+        "site_cats": [
+          "餐飲"
+        ],
+        "rate_pct": 2.4,
+        "rate_note": "揀咗（5X 全放呢類）：2.4%｜冇揀：0.4%",
+        "desc": "香港餐廳及食肆簽賬（按 Visa／Mastercard／銀聯商戶編號）；酒席宴會、私人宴會、包場，以及酒店／百貨公司／會所內餐飲除外",
+        "merchants": null,
+        "requires_choice": true,
+        "rate_if_not_chosen_pct": 0.4,
+        "merchants_en": null
+      },
+      {
+        "name": "賞世界",
+        "name_en": "Overseas & Mainland China",
+        "site_cats": [
+          "海外",
+          "日本",
+          "內地／澳門"
+        ],
+        "rate_pct": 2.4,
+        "rate_note": "揀咗（5X 全放呢類）：2.4%｜冇揀：0.4%",
+        "desc": "海外、中國內地及澳門簽賬；喺香港或以港幣進行嘅簽賬唔計",
+        "merchants": null,
+        "requires_choice": true,
+        "rate_if_not_chosen_pct": 0.4,
+        "merchants_en": null
+      },
+      {
+        "name": "賞享受",
+        "name_en": "Lifestyle",
+        "site_cats": [
+          "生活",
+          "交通"
+        ],
+        "rate_pct": 2.4,
+        "rate_note": "揀咗（5X 全放呢類）：2.4%｜冇揀：0.4%",
+        "desc": "指定商戶：健身中心、電影院、娛樂消閒、旅行社、個人保健、交通運輸（只限名單上商戶嘅香港分店）",
+        "merchants": {
+          "健身中心": [
+            "24/7 FITNESS",
+            "Be Earth",
+            "Gym Town Fitness",
+            "匹旦",
+            "PURE Group",
+            "Snap Fitness",
+            "Square Fitness",
+            "Stackd Pickleball"
+          ],
+          "電影院": [
+            "CGV Cinemas",
+            "英皇戲院",
+            "Festival Grand Cinema",
+            "康怡戲院",
+            "皇室戲院",
+            "K11 Art House",
+            "MCL 院線",
+            "Movie Town",
+            "STAR Cinema"
+          ],
+          "娛樂消閒": [
+            "焙著你烘焙",
+            "購票通",
+            "太古城中心冰上皇宮",
+            "EF English Centers",
+            "青苗琴行",
+            "快達票",
+            "KKBOX",
+            "KKTix",
+            "Moov",
+            "Neway CEO Karaoke",
+            "康體通",
+            "通利琴行"
+          ],
+          "旅行社": [
+            "hutchgo",
+            "KKDay",
+            "Klook",
+            "美麗華旅遊",
+            "新華旅遊",
+            "Trip.com",
+            "永安旅遊",
+            "油麻地旅遊"
+          ],
+          "個人保健": [
+            "ACME WELLNESS Hong Kong",
+            "Anhao Wellness",
+            "ASAP | Alternate Sauna And Plunge",
+            "°CRYO HONG KONG",
+            "FLOAT CO",
+            "沐館",
+            "Revive Spa & Holistic Wellness",
+            "Sense of Touch",
+            "Senses Studio",
+            "靜",
+            "日月按摩",
+            "The Ceremony Wellness Club",
+            "The Ice Bath Club",
+            "TONI&GUY HONG KONG",
+            "梔 Zi Massage & Wellness"
+          ],
+          "交通運輸": [
+            "加德士",
+            "城巴",
+            "ESSO",
+            "易通行",
+            "香港電車",
+            "九巴",
+            "MTR",
+            "PIT",
+            "Shell",
+            "Shell Recharge",
+            "SINOPEC",
+            "Tesla"
+          ]
+        },
+        "requires_choice": true,
+        "rate_if_not_chosen_pct": 0.4,
+        "merchants_en": {
+          "Fitness": [
+            "24/7 FITNESS",
+            "Be Earth",
+            "Gym Town Fitness",
+            "PICK POP",
+            "PURE Group",
+            "Snap Fitness",
+            "Square Fitness",
+            "Stackd Pickleball"
+          ],
+          "Cinemas": [
+            "CGV Cinemas",
+            "Emperor Cinemas",
+            "Festival Grand Cinema",
+            "Grand Kornhill Cinema",
+            "Grand Windsor Cinema",
+            "K11 Art House",
+            "MCL Cinemas",
+            "Movie Town",
+            "STAR Cinema"
+          ],
+          "Entertainment": [
+            "bakebe",
+            "Cityline (Hong Kong) Limited",
+            "Cityplaza Ice Palace",
+            "EF English Centers",
+            "Greenery Music",
+            "HKTicketing",
+            "KKBOX",
+            "KKTix",
+            "Moov",
+            "Neway CEO Karaoke",
+            "SmartPlay",
+            "Tom Lee Music"
+          ],
+          "Travel Agents": [
+            "hutchgo",
+            "KKDay",
+            "Klook",
+            "Miramar Travel",
+            "Sunflower Travel",
+            "Trip.com",
+            "Wing On Travel",
+            "YMT Travel"
+          ],
+          "Personal Wellness": [
+            "ACME WELLNESS Hong Kong",
+            "Anhao Wellness",
+            "ASAP | Alternate Sauna And Plunge",
+            "°CRYO HONG KONG",
+            "FLOAT CO",
+            "Moood Massage",
+            "Revive Spa & Holistic Wellness",
+            "Sense of Touch",
+            "Senses Studio",
+            "shh massage",
+            "Sun and Moon Massage",
+            "The Ceremony Wellness Club",
+            "The Ice Bath Club",
+            "TONI&GUY HONG KONG",
+            "Zi Massage & Wellness"
+          ],
+          "Transportation": [
+            "Caltex",
+            "Citybus",
+            "ESSO",
+            "HKeToll",
+            "HK Tramways",
+            "KMB",
+            "MTR",
+            "PIT",
+            "Shell",
+            "Shell Recharge",
+            "SINOPEC",
+            "Tesla"
+          ]
+        }
+      },
+      {
+        "name": "賞家居",
+        "name_en": "Home",
+        "site_cats": [
+          "超市",
+          "電子產品",
+          "生活"
+        ],
+        "rate_pct": 2.4,
+        "rate_note": "揀咗（5X 全放呢類）：2.4%｜冇揀：0.4%",
+        "desc": "指定商戶：超級市場、家居用品、電器、電訊公司、寵物護理（只限名單上商戶嘅香港分店）；電訊公司：用滙豐普通卡、滙豐金卡及滙豐銀聯雙幣信用卡網上繳費唔計",
+        "merchants": {
+          "超級市場": [
+            "759阿信屋",
+            "Big C",
+            "日記士多",
+            "Don Don Donki",
+            "大生生活超市",
+            "新鮮生活",
+            "GreenPrice",
+            "本灣水產",
+            "百佳超級市場",
+            "FUSION",
+            "TASTE",
+            "TASTE x FRESH",
+            "INTERNATIONAL",
+            "food le parc",
+            "GOURMET",
+            "GREAT FOOD HALL",
+            "多來買"
+          ],
+          "家居用品": [
+            "at.home",
+            "生活提案",
+            "生活工房",
+            "Jakewell",
+            "JHC真好城",
+            "KeyChain",
+            "生活館",
+            "生活廊",
+            "蓆夢思",
+            "歐化寶",
+            "歐化傢俬"
+          ],
+          "電器": [
+            "生活影音",
+            "百老滙",
+            "BRUNO",
+            "中原電器",
+            "豐澤",
+            "J SELECT",
+            "人気电器店",
+            "Panasonic陳列室",
+            "Price網購",
+            "三星",
+            "蘇寧",
+            "偉明電業",
+            "惠而浦網上商店W-Mall",
+            "衛訊",
+            "友和 YOHO"
+          ],
+          "電訊公司": [
+            "1O1O",
+            "3香港",
+            "3SUPREME",
+            "csl",
+            "Club Sim",
+            "HKT 家居電話",
+            "MO+",
+            "網上行",
+            "Now TV",
+            "SmarTone"
+          ],
+          "寵物護理": [
+            "犬家莊",
+            "寵物健康工房",
+            "樂高寵物",
+            "寵寵線",
+            "PETAMO",
+            "Petmium寵物百貨",
+            "PETSCO",
+            "寵物網",
+            "柏靈頓獸醫寵物用品",
+            "Q-Pets",
+            "紅蘿蔔",
+            "The Dog’s Garden",
+            "Three Little Meow"
+          ]
+        },
+        "requires_choice": true,
+        "rate_if_not_chosen_pct": 0.4,
+        "merchants_en": {
+          "Supermarkets": [
+            "759 Store",
+            "Big C",
+            "Day Day Store",
+            "Don Don Donki",
+            "DS GROCERIES",
+            "FRESH",
+            "GreenPrice",
+            "Hong Kong Flavour",
+            "PARKnSHOP",
+            "FUSION",
+            "TASTE",
+            "TASTE x FRESH",
+            "INTERNATIONAL",
+            "food le parc",
+            "GOURMET",
+            "GREAT FOOD HALL",
+            "$mart"
+          ],
+          "Home and Furniture": [
+            "at.home",
+            "City Life",
+            "Home+ By Ella",
+            "Jakewell",
+            "Japan Home Centre (JHC)",
+            "KeyChain",
+            "Life Kan",
+            "Life@HOME",
+            "SIMMONS",
+            "Ulfenbo",
+            "Ulferts"
+          ],
+          "Electronic Appliances": [
+            "AV Life",
+            "BROADWAY",
+            "BRUNO",
+            "Chung Yuen Electrical",
+            "FORTRESS",
+            "J SELECT",
+            "Ninki Denki",
+            "Panasonic Showroom",
+            "Price.com.hk",
+            "Samsung",
+            "Suning",
+            "Wai Ming Electrical",
+            "Whirlpool Official Online Store W-Mall",
+            "Wilson Communications",
+            "YOHO"
+          ],
+          "Telecom Companies": [
+            "1O1O",
+            "3HK",
+            "3SUPREME",
+            "csl",
+            "Club Sim",
+            "HKT HOME PHONE",
+            "MO+",
+            "NETVIGATOR",
+            "Now TV",
+            "SmarTone"
+          ],
+          "Pet Care": [
+            "DoggyHouse",
+            "Fovever Pets",
+            "Logo Pet",
+            "Pet Line",
+            "PETAMO",
+            "Petmium Superstore",
+            "PETSCO",
+            "PetsOrder",
+            "Pettington",
+            "Q-Pets",
+            "Red Carrot",
+            "The Dog’s Garden",
+            "Three Little Meow"
+          ]
+        }
+      },
+      {
+        "name": "賞購物",
+        "name_en": "Shopping",
+        "site_cats": [
+          "購物"
+        ],
+        "rate_pct": 2.4,
+        "rate_note": "揀咗（5X 全放呢類）：2.4%｜冇揀：0.4%",
+        "desc": "指定商戶：百貨公司、書店、潮流服飾／配件、護膚美妝、保健護理、其他（只限名單上商戶嘅香港分店，百貨公司專櫃及特賣場除外）",
+        "merchants": {
+          "百貨公司": [
+            "AEON",
+            "AEON STYLE",
+            "AEON SUPERMARKET",
+            "APITA",
+            "中藝（香港）",
+            "C生活",
+            "千色Citistore",
+            "city'super",
+            "city'super neighbourhood",
+            "city'super LOG-ON",
+            "HKTVmall",
+            "HARVEY NICHOLS",
+            "Living PLAZA by AEON",
+            "LOG-ON",
+            "MARKS & SPENCER",
+            "Mono Mono",
+            "先施百貨",
+            "崇光百貨",
+            "UNY 生活創富",
+            "永安百貨",
+            "一田"
+          ],
+          "書店": [
+            "中華書局",
+            "誠品書店",
+            "三聯書店",
+            "商務印書館"
+          ],
+          "潮流服飾 / 配件": [
+            "7 For All Mankind",
+            "agnès b.",
+            "BIRKENSTOCK",
+            "Brooks Brothers",
+            "Club Monaco",
+            "Columbia",
+            "Crocs",
+            "DECATHLON",
+            "ECCO",
+            "eGG Optical Boutique",
+            "Go Wild",
+            "GU",
+            "MISCH MASCH",
+            "NICAL",
+            "眼鏡88",
+            "ORiental Traffic",
+            "WA ORiental Traffic",
+            "ROCKPORT",
+            "SKECHERS",
+            "SPORT b.",
+            "Teva",
+            "Theory",
+            "TWIST",
+            "UGG",
+            "ZALORA",
+            "Zoff"
+          ],
+          "護膚美妝": [
+            "@cosme STORE",
+            "BEAUTY AVENUE",
+            "法國嬌蘭",
+            "IPSA",
+            "JOYCE BEAUTY",
+            "mtm labo",
+            "TIME by mtm labo",
+            "SPA by mtm labo",
+            "NARS",
+            "莎莎",
+            "Serge Lutens",
+            "SHISEIDO",
+            "雪花秀"
+          ],
+          "保健護理": [
+            "南北行",
+            "OSIM",
+            "OTO",
+            "SLOWOOD",
+            "維特健靈",
+            "位元堂",
+            "屈臣氏"
+          ],
+          "其他": [
+            "Afterschool",
+            "agnes b. FLEURISTE",
+            "Cantevole",
+            "CASETiFY",
+            "La Bohéme",
+            "ROYCE'",
+            "玩具“反”斗城",
+            "屈臣氏酒窖"
+          ]
+        },
+        "requires_choice": true,
+        "rate_if_not_chosen_pct": 0.4,
+        "merchants_en": {
+          "Department Store": [
+            "AEON",
+            "AEON STYLE",
+            "AEON SUPERMARKET",
+            "APITA",
+            "Chinese Arts & Crafts (H.K.)",
+            "Citilife",
+            "Citistore",
+            "city'super",
+            "city'super neighbourhood",
+            "city'super LOG-ON",
+            "HARVEY NICHOLS",
+            "HKTVmall",
+            "Living PLAZA by AEON",
+            "LOG-ON",
+            "MARKS & SPENCER",
+            "Mono Mono",
+            "Sincere Department Store",
+            "SOGO",
+            "UNY",
+            "Wing On Department Stores / Wing On Plus",
+            "YATA"
+          ],
+          "Bookstores": [
+            "Chung Hwa Book",
+            "eslite bookstore",
+            "Joint Publishing",
+            "The Commercial Press"
+          ],
+          "Fashion / Accessories": [
+            "7 For All Mankind",
+            "agnès b.",
+            "BIRKENSTOCK",
+            "Brooks Brothers",
+            "Club Monaco",
+            "Columbia",
+            "Crocs",
+            "DECATHLON",
+            "ECCO",
+            "eGG Optical Boutique",
+            "Go Wild",
+            "GU",
+            "MISCH MASCH",
+            "NICAL",
+            "OPTICAL 88",
+            "ORiental Traffic",
+            "WA ORiental Traffic",
+            "ROCKPORT",
+            "SKECHERS",
+            "SPORT b.",
+            "Teva",
+            "Theory",
+            "TWIST",
+            "UGG",
+            "ZALORA",
+            "Zoff"
+          ],
+          "Beauty": [
+            "@cosme STORE",
+            "BEAUTY AVENUE",
+            "GUERLAIN",
+            "IPSA",
+            "JOYCE BEAUTY",
+            "mtm labo",
+            "TIME by mtm labo",
+            "SPA by mtm labo",
+            "NARS",
+            "Sa Sa",
+            "Serge Lutens",
+            "SHISEIDO",
+            "Sulwhasoo"
+          ],
+          "Wellness Grocery": [
+            "Nam Pei Hong",
+            "OSIM",
+            "OTO",
+            "SLOWOOD",
+            "Vita Green",
+            "Wai Yuen Tong",
+            "Watsons"
+          ],
+          "Others": [
+            "Afterschool",
+            "agnes b. FLEURISTE",
+            "Cantevole",
+            "CASETiFY",
+            "La Bohéme",
+            "ROYCE'",
+            "Toys\"R\"Us",
+            "Watson's Wine"
+          ]
+        }
+      }
+    ],
+    "merchant_list_url": "https://www.hsbc.com.hk/zh-hk/credit-cards/rewards/your-choice/",
+    "promo_url": "https://www.hsbc.com.hk/zh-hk/credit-cards/rewards/your-choice/",
+    "changes": null
+  },
+  {
     "id": "hsbc-gold-rewards",
     "bank": "滙豐 HSBC",
     "bank_key": "hsbc",
@@ -1706,7 +3009,7 @@
         "url": "https://www.hsbc.com.hk/zh-hk/help/faq/credit-cards/rewards/"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-04",
     "source_type": "official",
     "cat_rates": {
@@ -2258,6 +3561,657 @@
     "promo_url": null
   },
   {
+    "id": "hsbc-gold-rewards-2027",
+    "bank": "滙豐 HSBC",
+    "bank_key": "hsbc",
+    "issuer_type": "銀行",
+    "card": "滙豐滙財金卡",
+    "card_id": "hsbc-gold",
+    "card_type": "現金回贈卡",
+    "offer_type": "簽賬回贈",
+    "title": "2027 最紅自主獎賞自選類別最高 2.4%",
+    "categories": [
+      "現金回贈",
+      "餐飲",
+      "海外",
+      "超市",
+      "交通",
+      "內地／澳門",
+      "日本",
+      "電子產品",
+      "購物",
+      "生活"
+    ],
+    "summary_zh": "2027年1月1日至12月31日：「最紅自主獎賞」5 大類別（賞滋味、賞世界、賞享受、賞家居、賞購物）：將額外 5X 全部放喺自選類別就有 2.4%（0.4% 基本 + 2%）；冇揀嘅類別同其他簽賬基本回贈 0.4%。",
+    "key_terms": [
+      "5 大類別：賞滋味、賞世界、賞享受、賞家居、賞購物（官方條款第 5 條）",
+      "基本 1X =「獎賞錢」$1／HK$250（0.4%）；額外 5X = 2%",
+      "電子錢包（包括增值）、八達通／儲值卡增值、經滙豐網上／手機理財繳費、分期計劃月供等唔計（條款第 26 條）",
+      "滙豐 Red、EveryMile、HSBC Privé 及公司卡等不適用",
+      "登記後三個工作天內開始獲享額外「獎賞錢」；登記後唔可以更改類別及倍數分配"
+    ],
+    "caps": "額外「獎賞錢」只計每年首 HK$100,000 合資格簽賬（即最多額外 $2,000「獎賞錢」）；5X 可以分開放唔同類別，登記後唔可以更改",
+    "validity_text": "2027年1月1日至2027年12月31日（登記期 2027年1月1日至2027年10月31日）",
+    "start_date": "2027-01-01",
+    "expiry_date": "2027-12-31",
+    "rebate_pct": 2.4,
+    "hkd_per_mile": null,
+    "welcome_value_hkd": null,
+    "welcome_miles": null,
+    "min_spend_hkd": null,
+    "annual_fee_hkd": null,
+    "annual_fee_note": null,
+    "fx_fee_pct": null,
+    "requires_registration": true,
+    "source_url": "https://www.hsbc.com.hk/zh-hk/credit-cards/rewards/your-choice/",
+    "source_label": "滙豐「最紅自主獎賞」官方頁",
+    "extra_sources": [
+      {
+        "label": "2027「最紅自主獎賞」條款及細則（PDF）",
+        "url": "https://www.hsbc.com.hk/content/dam/hsbc/hk/tc/docs/credit-cards/rewards/2027-red-hot-rewards-of-your-choice-terms-and-conditions.pdf"
+      },
+      {
+        "label": "最紅自主獎賞英文版商戶名單",
+        "url": "https://www.hsbc.com.hk/credit-cards/rewards/your-choice/"
+      }
+    ],
+    "last_checked": "2026-12-31",
+    "added_date": "2026-12-31",
+    "source_type": "official",
+    "cat_rates": {
+      "餐飲": 2.4,
+      "海外": 2.4,
+      "日本": 2.4,
+      "內地／澳門": 2.4,
+      "生活": 2.4,
+      "交通": 2.4,
+      "超市": 2.4,
+      "電子產品": 2.4,
+      "購物": 2.4
+    },
+    "rebate_cap_hkd": null,
+    "cap_period": null,
+    "min_spend_for_rate_hkd": null,
+    "registration_method": "app",
+    "registration_app": "滙豐 Reward+",
+    "registration_url": "https://www.hsbc.com.hk/zh-hk/forms/red-hot-rewards-of-your-choice/",
+    "registration_deadline": "2027-10-31",
+    "registration_note_zh": "📱 2027年「最紅自主獎賞」由 1/1/2027 起至 31/10/2027，喺滙豐 Reward+ App 或滙豐網頁登記；登記後三個工作天內開始獲享額外「獎賞錢」",
+    "registration_confirmed": true,
+    "reward_categories": [
+      {
+        "name": "賞滋味",
+        "name_en": "Dining",
+        "site_cats": [
+          "餐飲"
+        ],
+        "rate_pct": 2.4,
+        "rate_note": "揀咗（5X 全放呢類）：2.4%｜冇揀：0.4%",
+        "desc": "香港餐廳及食肆簽賬（按 Visa／Mastercard／銀聯商戶編號）；酒席宴會、私人宴會、包場，以及酒店／百貨公司／會所內餐飲除外",
+        "merchants": null,
+        "requires_choice": true,
+        "rate_if_not_chosen_pct": 0.4,
+        "merchants_en": null
+      },
+      {
+        "name": "賞世界",
+        "name_en": "Overseas & Mainland China",
+        "site_cats": [
+          "海外",
+          "日本",
+          "內地／澳門"
+        ],
+        "rate_pct": 2.4,
+        "rate_note": "揀咗（5X 全放呢類）：2.4%｜冇揀：0.4%",
+        "desc": "海外、中國內地及澳門簽賬；喺香港或以港幣進行嘅簽賬唔計",
+        "merchants": null,
+        "requires_choice": true,
+        "rate_if_not_chosen_pct": 0.4,
+        "merchants_en": null
+      },
+      {
+        "name": "賞享受",
+        "name_en": "Lifestyle",
+        "site_cats": [
+          "生活",
+          "交通"
+        ],
+        "rate_pct": 2.4,
+        "rate_note": "揀咗（5X 全放呢類）：2.4%｜冇揀：0.4%",
+        "desc": "指定商戶：健身中心、電影院、娛樂消閒、旅行社、個人保健、交通運輸（只限名單上商戶嘅香港分店）",
+        "merchants": {
+          "健身中心": [
+            "24/7 FITNESS",
+            "Be Earth",
+            "Gym Town Fitness",
+            "匹旦",
+            "PURE Group",
+            "Snap Fitness",
+            "Square Fitness",
+            "Stackd Pickleball"
+          ],
+          "電影院": [
+            "CGV Cinemas",
+            "英皇戲院",
+            "Festival Grand Cinema",
+            "康怡戲院",
+            "皇室戲院",
+            "K11 Art House",
+            "MCL 院線",
+            "Movie Town",
+            "STAR Cinema"
+          ],
+          "娛樂消閒": [
+            "焙著你烘焙",
+            "購票通",
+            "太古城中心冰上皇宮",
+            "EF English Centers",
+            "青苗琴行",
+            "快達票",
+            "KKBOX",
+            "KKTix",
+            "Moov",
+            "Neway CEO Karaoke",
+            "康體通",
+            "通利琴行"
+          ],
+          "旅行社": [
+            "hutchgo",
+            "KKDay",
+            "Klook",
+            "美麗華旅遊",
+            "新華旅遊",
+            "Trip.com",
+            "永安旅遊",
+            "油麻地旅遊"
+          ],
+          "個人保健": [
+            "ACME WELLNESS Hong Kong",
+            "Anhao Wellness",
+            "ASAP | Alternate Sauna And Plunge",
+            "°CRYO HONG KONG",
+            "FLOAT CO",
+            "沐館",
+            "Revive Spa & Holistic Wellness",
+            "Sense of Touch",
+            "Senses Studio",
+            "靜",
+            "日月按摩",
+            "The Ceremony Wellness Club",
+            "The Ice Bath Club",
+            "TONI&GUY HONG KONG",
+            "梔 Zi Massage & Wellness"
+          ],
+          "交通運輸": [
+            "加德士",
+            "城巴",
+            "ESSO",
+            "易通行",
+            "香港電車",
+            "九巴",
+            "MTR",
+            "PIT",
+            "Shell",
+            "Shell Recharge",
+            "SINOPEC",
+            "Tesla"
+          ]
+        },
+        "requires_choice": true,
+        "rate_if_not_chosen_pct": 0.4,
+        "merchants_en": {
+          "Fitness": [
+            "24/7 FITNESS",
+            "Be Earth",
+            "Gym Town Fitness",
+            "PICK POP",
+            "PURE Group",
+            "Snap Fitness",
+            "Square Fitness",
+            "Stackd Pickleball"
+          ],
+          "Cinemas": [
+            "CGV Cinemas",
+            "Emperor Cinemas",
+            "Festival Grand Cinema",
+            "Grand Kornhill Cinema",
+            "Grand Windsor Cinema",
+            "K11 Art House",
+            "MCL Cinemas",
+            "Movie Town",
+            "STAR Cinema"
+          ],
+          "Entertainment": [
+            "bakebe",
+            "Cityline (Hong Kong) Limited",
+            "Cityplaza Ice Palace",
+            "EF English Centers",
+            "Greenery Music",
+            "HKTicketing",
+            "KKBOX",
+            "KKTix",
+            "Moov",
+            "Neway CEO Karaoke",
+            "SmartPlay",
+            "Tom Lee Music"
+          ],
+          "Travel Agents": [
+            "hutchgo",
+            "KKDay",
+            "Klook",
+            "Miramar Travel",
+            "Sunflower Travel",
+            "Trip.com",
+            "Wing On Travel",
+            "YMT Travel"
+          ],
+          "Personal Wellness": [
+            "ACME WELLNESS Hong Kong",
+            "Anhao Wellness",
+            "ASAP | Alternate Sauna And Plunge",
+            "°CRYO HONG KONG",
+            "FLOAT CO",
+            "Moood Massage",
+            "Revive Spa & Holistic Wellness",
+            "Sense of Touch",
+            "Senses Studio",
+            "shh massage",
+            "Sun and Moon Massage",
+            "The Ceremony Wellness Club",
+            "The Ice Bath Club",
+            "TONI&GUY HONG KONG",
+            "Zi Massage & Wellness"
+          ],
+          "Transportation": [
+            "Caltex",
+            "Citybus",
+            "ESSO",
+            "HKeToll",
+            "HK Tramways",
+            "KMB",
+            "MTR",
+            "PIT",
+            "Shell",
+            "Shell Recharge",
+            "SINOPEC",
+            "Tesla"
+          ]
+        }
+      },
+      {
+        "name": "賞家居",
+        "name_en": "Home",
+        "site_cats": [
+          "超市",
+          "電子產品",
+          "生活"
+        ],
+        "rate_pct": 2.4,
+        "rate_note": "揀咗（5X 全放呢類）：2.4%｜冇揀：0.4%",
+        "desc": "指定商戶：超級市場、家居用品、電器、電訊公司、寵物護理（只限名單上商戶嘅香港分店）；電訊公司：用滙豐普通卡、滙豐金卡及滙豐銀聯雙幣信用卡網上繳費唔計",
+        "merchants": {
+          "超級市場": [
+            "759阿信屋",
+            "Big C",
+            "日記士多",
+            "Don Don Donki",
+            "大生生活超市",
+            "新鮮生活",
+            "GreenPrice",
+            "本灣水產",
+            "百佳超級市場",
+            "FUSION",
+            "TASTE",
+            "TASTE x FRESH",
+            "INTERNATIONAL",
+            "food le parc",
+            "GOURMET",
+            "GREAT FOOD HALL",
+            "多來買"
+          ],
+          "家居用品": [
+            "at.home",
+            "生活提案",
+            "生活工房",
+            "Jakewell",
+            "JHC真好城",
+            "KeyChain",
+            "生活館",
+            "生活廊",
+            "蓆夢思",
+            "歐化寶",
+            "歐化傢俬"
+          ],
+          "電器": [
+            "生活影音",
+            "百老滙",
+            "BRUNO",
+            "中原電器",
+            "豐澤",
+            "J SELECT",
+            "人気电器店",
+            "Panasonic陳列室",
+            "Price網購",
+            "三星",
+            "蘇寧",
+            "偉明電業",
+            "惠而浦網上商店W-Mall",
+            "衛訊",
+            "友和 YOHO"
+          ],
+          "電訊公司": [
+            "1O1O",
+            "3香港",
+            "3SUPREME",
+            "csl",
+            "Club Sim",
+            "HKT 家居電話",
+            "MO+",
+            "網上行",
+            "Now TV",
+            "SmarTone"
+          ],
+          "寵物護理": [
+            "犬家莊",
+            "寵物健康工房",
+            "樂高寵物",
+            "寵寵線",
+            "PETAMO",
+            "Petmium寵物百貨",
+            "PETSCO",
+            "寵物網",
+            "柏靈頓獸醫寵物用品",
+            "Q-Pets",
+            "紅蘿蔔",
+            "The Dog’s Garden",
+            "Three Little Meow"
+          ]
+        },
+        "requires_choice": true,
+        "rate_if_not_chosen_pct": 0.4,
+        "merchants_en": {
+          "Supermarkets": [
+            "759 Store",
+            "Big C",
+            "Day Day Store",
+            "Don Don Donki",
+            "DS GROCERIES",
+            "FRESH",
+            "GreenPrice",
+            "Hong Kong Flavour",
+            "PARKnSHOP",
+            "FUSION",
+            "TASTE",
+            "TASTE x FRESH",
+            "INTERNATIONAL",
+            "food le parc",
+            "GOURMET",
+            "GREAT FOOD HALL",
+            "$mart"
+          ],
+          "Home and Furniture": [
+            "at.home",
+            "City Life",
+            "Home+ By Ella",
+            "Jakewell",
+            "Japan Home Centre (JHC)",
+            "KeyChain",
+            "Life Kan",
+            "Life@HOME",
+            "SIMMONS",
+            "Ulfenbo",
+            "Ulferts"
+          ],
+          "Electronic Appliances": [
+            "AV Life",
+            "BROADWAY",
+            "BRUNO",
+            "Chung Yuen Electrical",
+            "FORTRESS",
+            "J SELECT",
+            "Ninki Denki",
+            "Panasonic Showroom",
+            "Price.com.hk",
+            "Samsung",
+            "Suning",
+            "Wai Ming Electrical",
+            "Whirlpool Official Online Store W-Mall",
+            "Wilson Communications",
+            "YOHO"
+          ],
+          "Telecom Companies": [
+            "1O1O",
+            "3HK",
+            "3SUPREME",
+            "csl",
+            "Club Sim",
+            "HKT HOME PHONE",
+            "MO+",
+            "NETVIGATOR",
+            "Now TV",
+            "SmarTone"
+          ],
+          "Pet Care": [
+            "DoggyHouse",
+            "Fovever Pets",
+            "Logo Pet",
+            "Pet Line",
+            "PETAMO",
+            "Petmium Superstore",
+            "PETSCO",
+            "PetsOrder",
+            "Pettington",
+            "Q-Pets",
+            "Red Carrot",
+            "The Dog’s Garden",
+            "Three Little Meow"
+          ]
+        }
+      },
+      {
+        "name": "賞購物",
+        "name_en": "Shopping",
+        "site_cats": [
+          "購物"
+        ],
+        "rate_pct": 2.4,
+        "rate_note": "揀咗（5X 全放呢類）：2.4%｜冇揀：0.4%",
+        "desc": "指定商戶：百貨公司、書店、潮流服飾／配件、護膚美妝、保健護理、其他（只限名單上商戶嘅香港分店，百貨公司專櫃及特賣場除外）",
+        "merchants": {
+          "百貨公司": [
+            "AEON",
+            "AEON STYLE",
+            "AEON SUPERMARKET",
+            "APITA",
+            "中藝（香港）",
+            "C生活",
+            "千色Citistore",
+            "city'super",
+            "city'super neighbourhood",
+            "city'super LOG-ON",
+            "HKTVmall",
+            "HARVEY NICHOLS",
+            "Living PLAZA by AEON",
+            "LOG-ON",
+            "MARKS & SPENCER",
+            "Mono Mono",
+            "先施百貨",
+            "崇光百貨",
+            "UNY 生活創富",
+            "永安百貨",
+            "一田"
+          ],
+          "書店": [
+            "中華書局",
+            "誠品書店",
+            "三聯書店",
+            "商務印書館"
+          ],
+          "潮流服飾 / 配件": [
+            "7 For All Mankind",
+            "agnès b.",
+            "BIRKENSTOCK",
+            "Brooks Brothers",
+            "Club Monaco",
+            "Columbia",
+            "Crocs",
+            "DECATHLON",
+            "ECCO",
+            "eGG Optical Boutique",
+            "Go Wild",
+            "GU",
+            "MISCH MASCH",
+            "NICAL",
+            "眼鏡88",
+            "ORiental Traffic",
+            "WA ORiental Traffic",
+            "ROCKPORT",
+            "SKECHERS",
+            "SPORT b.",
+            "Teva",
+            "Theory",
+            "TWIST",
+            "UGG",
+            "ZALORA",
+            "Zoff"
+          ],
+          "護膚美妝": [
+            "@cosme STORE",
+            "BEAUTY AVENUE",
+            "法國嬌蘭",
+            "IPSA",
+            "JOYCE BEAUTY",
+            "mtm labo",
+            "TIME by mtm labo",
+            "SPA by mtm labo",
+            "NARS",
+            "莎莎",
+            "Serge Lutens",
+            "SHISEIDO",
+            "雪花秀"
+          ],
+          "保健護理": [
+            "南北行",
+            "OSIM",
+            "OTO",
+            "SLOWOOD",
+            "維特健靈",
+            "位元堂",
+            "屈臣氏"
+          ],
+          "其他": [
+            "Afterschool",
+            "agnes b. FLEURISTE",
+            "Cantevole",
+            "CASETiFY",
+            "La Bohéme",
+            "ROYCE'",
+            "玩具“反”斗城",
+            "屈臣氏酒窖"
+          ]
+        },
+        "requires_choice": true,
+        "rate_if_not_chosen_pct": 0.4,
+        "merchants_en": {
+          "Department Store": [
+            "AEON",
+            "AEON STYLE",
+            "AEON SUPERMARKET",
+            "APITA",
+            "Chinese Arts & Crafts (H.K.)",
+            "Citilife",
+            "Citistore",
+            "city'super",
+            "city'super neighbourhood",
+            "city'super LOG-ON",
+            "HARVEY NICHOLS",
+            "HKTVmall",
+            "Living PLAZA by AEON",
+            "LOG-ON",
+            "MARKS & SPENCER",
+            "Mono Mono",
+            "Sincere Department Store",
+            "SOGO",
+            "UNY",
+            "Wing On Department Stores / Wing On Plus",
+            "YATA"
+          ],
+          "Bookstores": [
+            "Chung Hwa Book",
+            "eslite bookstore",
+            "Joint Publishing",
+            "The Commercial Press"
+          ],
+          "Fashion / Accessories": [
+            "7 For All Mankind",
+            "agnès b.",
+            "BIRKENSTOCK",
+            "Brooks Brothers",
+            "Club Monaco",
+            "Columbia",
+            "Crocs",
+            "DECATHLON",
+            "ECCO",
+            "eGG Optical Boutique",
+            "Go Wild",
+            "GU",
+            "MISCH MASCH",
+            "NICAL",
+            "OPTICAL 88",
+            "ORiental Traffic",
+            "WA ORiental Traffic",
+            "ROCKPORT",
+            "SKECHERS",
+            "SPORT b.",
+            "Teva",
+            "Theory",
+            "TWIST",
+            "UGG",
+            "ZALORA",
+            "Zoff"
+          ],
+          "Beauty": [
+            "@cosme STORE",
+            "BEAUTY AVENUE",
+            "GUERLAIN",
+            "IPSA",
+            "JOYCE BEAUTY",
+            "mtm labo",
+            "TIME by mtm labo",
+            "SPA by mtm labo",
+            "NARS",
+            "Sa Sa",
+            "Serge Lutens",
+            "SHISEIDO",
+            "Sulwhasoo"
+          ],
+          "Wellness Grocery": [
+            "Nam Pei Hong",
+            "OSIM",
+            "OTO",
+            "SLOWOOD",
+            "Vita Green",
+            "Wai Yuen Tong",
+            "Watsons"
+          ],
+          "Others": [
+            "Afterschool",
+            "agnes b. FLEURISTE",
+            "Cantevole",
+            "CASETiFY",
+            "La Bohéme",
+            "ROYCE'",
+            "Toys\"R\"Us",
+            "Watson's Wine"
+          ]
+        }
+      }
+    ],
+    "merchant_list_url": "https://www.hsbc.com.hk/zh-hk/credit-cards/rewards/your-choice/",
+    "promo_url": "https://www.hsbc.com.hk/zh-hk/credit-cards/rewards/your-choice/",
+    "changes": null
+  },
+  {
     "id": "hsbc-pulse-welcome",
     "bank": "滙豐 HSBC",
     "bank_key": "hsbc",
@@ -2305,7 +4259,7 @@
         "url": "https://www.hsbc.com.hk/content/dam/hsbc/hk/docs/credit-cards/key-fact-statement.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -2396,7 +4350,7 @@
         "url": "https://www.hsbc.com.hk/zh-hk/help/faq/credit-cards/rewards/"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": {
@@ -2947,6 +4901,658 @@
     "merchant_list_url": "https://www.hsbc.com.hk/zh-hk/credit-cards/rewards/your-choice/"
   },
   {
+    "id": "hsbc-pulse-rewards-2027",
+    "bank": "滙豐 HSBC",
+    "bank_key": "hsbc",
+    "issuer_type": "銀行",
+    "card": "滙豐 Pulse 銀聯雙幣鑽石信用卡",
+    "card_id": "hsbc-pulse",
+    "card_type": "現金回贈卡",
+    "offer_type": "簽賬回贈",
+    "title": "2027 最紅自主獎賞自選類別最高 2.4%",
+    "categories": [
+      "現金回贈",
+      "餐飲",
+      "海外",
+      "超市",
+      "交通",
+      "內地／澳門",
+      "日本",
+      "電子產品",
+      "購物",
+      "生活"
+    ],
+    "summary_zh": "2027年1月1日至12月31日：「最紅自主獎賞」5 大類別（賞滋味、賞世界、賞享受、賞家居、賞購物）：將額外 5X 全部放喺自選類別就有 2.4%（0.4% 基本 + 2%）；冇揀嘅類別同其他簽賬基本回贈 0.4%。",
+    "key_terms": [
+      "5 大類別：賞滋味、賞世界、賞享受、賞家居、賞購物（官方條款第 5 條）",
+      "基本 1X =「獎賞錢」$1／HK$250（0.4%）；額外 5X = 2%",
+      "電子錢包（包括增值）、八達通／儲值卡增值、經滙豐網上／手機理財繳費、分期計劃月供等唔計（條款第 26 條）",
+      "滙豐 Red、EveryMile、HSBC Privé 及公司卡等不適用",
+      "登記後三個工作天內開始獲享額外「獎賞錢」；登記後唔可以更改類別及倍數分配",
+      "此項只列 2027 最紅自主獎賞本身嘅回贈；其他卡種專屬獎賞請睇該卡產品頁"
+    ],
+    "caps": "額外「獎賞錢」只計每年首 HK$100,000 合資格簽賬（即最多額外 $2,000「獎賞錢」）；5X 可以分開放唔同類別，登記後唔可以更改",
+    "validity_text": "2027年1月1日至2027年12月31日（登記期 2027年1月1日至2027年10月31日）",
+    "start_date": "2027-01-01",
+    "expiry_date": "2027-12-31",
+    "rebate_pct": 2.4,
+    "hkd_per_mile": null,
+    "welcome_value_hkd": null,
+    "welcome_miles": null,
+    "min_spend_hkd": null,
+    "annual_fee_hkd": 1800,
+    "annual_fee_note": "首兩年免年費（迎新條款）；人民幣／澳門幣交易免 1.95% 手續費",
+    "fx_fee_pct": 0,
+    "requires_registration": true,
+    "source_url": "https://www.hsbc.com.hk/zh-hk/credit-cards/rewards/your-choice/",
+    "source_label": "滙豐「最紅自主獎賞」官方頁",
+    "extra_sources": [
+      {
+        "label": "2027「最紅自主獎賞」條款及細則（PDF）",
+        "url": "https://www.hsbc.com.hk/content/dam/hsbc/hk/tc/docs/credit-cards/rewards/2027-red-hot-rewards-of-your-choice-terms-and-conditions.pdf"
+      },
+      {
+        "label": "最紅自主獎賞英文版商戶名單",
+        "url": "https://www.hsbc.com.hk/credit-cards/rewards/your-choice/"
+      }
+    ],
+    "last_checked": "2026-12-31",
+    "added_date": "2026-12-31",
+    "source_type": "official",
+    "cat_rates": {
+      "餐飲": 2.4,
+      "海外": 2.4,
+      "日本": 2.4,
+      "內地／澳門": 2.4,
+      "生活": 2.4,
+      "交通": 2.4,
+      "超市": 2.4,
+      "電子產品": 2.4,
+      "購物": 2.4
+    },
+    "rebate_cap_hkd": null,
+    "cap_period": null,
+    "min_spend_for_rate_hkd": null,
+    "registration_method": "app",
+    "registration_app": "滙豐 Reward+",
+    "registration_url": "https://www.hsbc.com.hk/zh-hk/forms/red-hot-rewards-of-your-choice/",
+    "registration_deadline": "2027-10-31",
+    "registration_note_zh": "📱 2027年「最紅自主獎賞」由 1/1/2027 起至 31/10/2027，喺滙豐 Reward+ App 或滙豐網頁登記；登記後三個工作天內開始獲享額外「獎賞錢」",
+    "registration_confirmed": true,
+    "reward_categories": [
+      {
+        "name": "賞滋味",
+        "name_en": "Dining",
+        "site_cats": [
+          "餐飲"
+        ],
+        "rate_pct": 2.4,
+        "rate_note": "揀咗（5X 全放呢類）：2.4%｜冇揀：0.4%",
+        "desc": "香港餐廳及食肆簽賬（按 Visa／Mastercard／銀聯商戶編號）；酒席宴會、私人宴會、包場，以及酒店／百貨公司／會所內餐飲除外",
+        "merchants": null,
+        "requires_choice": true,
+        "rate_if_not_chosen_pct": 0.4,
+        "merchants_en": null
+      },
+      {
+        "name": "賞世界",
+        "name_en": "Overseas & Mainland China",
+        "site_cats": [
+          "海外",
+          "日本",
+          "內地／澳門"
+        ],
+        "rate_pct": 2.4,
+        "rate_note": "揀咗（5X 全放呢類）：2.4%｜冇揀：0.4%",
+        "desc": "海外、中國內地及澳門簽賬；喺香港或以港幣進行嘅簽賬唔計",
+        "merchants": null,
+        "requires_choice": true,
+        "rate_if_not_chosen_pct": 0.4,
+        "merchants_en": null
+      },
+      {
+        "name": "賞享受",
+        "name_en": "Lifestyle",
+        "site_cats": [
+          "生活",
+          "交通"
+        ],
+        "rate_pct": 2.4,
+        "rate_note": "揀咗（5X 全放呢類）：2.4%｜冇揀：0.4%",
+        "desc": "指定商戶：健身中心、電影院、娛樂消閒、旅行社、個人保健、交通運輸（只限名單上商戶嘅香港分店）",
+        "merchants": {
+          "健身中心": [
+            "24/7 FITNESS",
+            "Be Earth",
+            "Gym Town Fitness",
+            "匹旦",
+            "PURE Group",
+            "Snap Fitness",
+            "Square Fitness",
+            "Stackd Pickleball"
+          ],
+          "電影院": [
+            "CGV Cinemas",
+            "英皇戲院",
+            "Festival Grand Cinema",
+            "康怡戲院",
+            "皇室戲院",
+            "K11 Art House",
+            "MCL 院線",
+            "Movie Town",
+            "STAR Cinema"
+          ],
+          "娛樂消閒": [
+            "焙著你烘焙",
+            "購票通",
+            "太古城中心冰上皇宮",
+            "EF English Centers",
+            "青苗琴行",
+            "快達票",
+            "KKBOX",
+            "KKTix",
+            "Moov",
+            "Neway CEO Karaoke",
+            "康體通",
+            "通利琴行"
+          ],
+          "旅行社": [
+            "hutchgo",
+            "KKDay",
+            "Klook",
+            "美麗華旅遊",
+            "新華旅遊",
+            "Trip.com",
+            "永安旅遊",
+            "油麻地旅遊"
+          ],
+          "個人保健": [
+            "ACME WELLNESS Hong Kong",
+            "Anhao Wellness",
+            "ASAP | Alternate Sauna And Plunge",
+            "°CRYO HONG KONG",
+            "FLOAT CO",
+            "沐館",
+            "Revive Spa & Holistic Wellness",
+            "Sense of Touch",
+            "Senses Studio",
+            "靜",
+            "日月按摩",
+            "The Ceremony Wellness Club",
+            "The Ice Bath Club",
+            "TONI&GUY HONG KONG",
+            "梔 Zi Massage & Wellness"
+          ],
+          "交通運輸": [
+            "加德士",
+            "城巴",
+            "ESSO",
+            "易通行",
+            "香港電車",
+            "九巴",
+            "MTR",
+            "PIT",
+            "Shell",
+            "Shell Recharge",
+            "SINOPEC",
+            "Tesla"
+          ]
+        },
+        "requires_choice": true,
+        "rate_if_not_chosen_pct": 0.4,
+        "merchants_en": {
+          "Fitness": [
+            "24/7 FITNESS",
+            "Be Earth",
+            "Gym Town Fitness",
+            "PICK POP",
+            "PURE Group",
+            "Snap Fitness",
+            "Square Fitness",
+            "Stackd Pickleball"
+          ],
+          "Cinemas": [
+            "CGV Cinemas",
+            "Emperor Cinemas",
+            "Festival Grand Cinema",
+            "Grand Kornhill Cinema",
+            "Grand Windsor Cinema",
+            "K11 Art House",
+            "MCL Cinemas",
+            "Movie Town",
+            "STAR Cinema"
+          ],
+          "Entertainment": [
+            "bakebe",
+            "Cityline (Hong Kong) Limited",
+            "Cityplaza Ice Palace",
+            "EF English Centers",
+            "Greenery Music",
+            "HKTicketing",
+            "KKBOX",
+            "KKTix",
+            "Moov",
+            "Neway CEO Karaoke",
+            "SmartPlay",
+            "Tom Lee Music"
+          ],
+          "Travel Agents": [
+            "hutchgo",
+            "KKDay",
+            "Klook",
+            "Miramar Travel",
+            "Sunflower Travel",
+            "Trip.com",
+            "Wing On Travel",
+            "YMT Travel"
+          ],
+          "Personal Wellness": [
+            "ACME WELLNESS Hong Kong",
+            "Anhao Wellness",
+            "ASAP | Alternate Sauna And Plunge",
+            "°CRYO HONG KONG",
+            "FLOAT CO",
+            "Moood Massage",
+            "Revive Spa & Holistic Wellness",
+            "Sense of Touch",
+            "Senses Studio",
+            "shh massage",
+            "Sun and Moon Massage",
+            "The Ceremony Wellness Club",
+            "The Ice Bath Club",
+            "TONI&GUY HONG KONG",
+            "Zi Massage & Wellness"
+          ],
+          "Transportation": [
+            "Caltex",
+            "Citybus",
+            "ESSO",
+            "HKeToll",
+            "HK Tramways",
+            "KMB",
+            "MTR",
+            "PIT",
+            "Shell",
+            "Shell Recharge",
+            "SINOPEC",
+            "Tesla"
+          ]
+        }
+      },
+      {
+        "name": "賞家居",
+        "name_en": "Home",
+        "site_cats": [
+          "超市",
+          "電子產品",
+          "生活"
+        ],
+        "rate_pct": 2.4,
+        "rate_note": "揀咗（5X 全放呢類）：2.4%｜冇揀：0.4%",
+        "desc": "指定商戶：超級市場、家居用品、電器、電訊公司、寵物護理（只限名單上商戶嘅香港分店）；電訊公司：用滙豐普通卡、滙豐金卡及滙豐銀聯雙幣信用卡網上繳費唔計",
+        "merchants": {
+          "超級市場": [
+            "759阿信屋",
+            "Big C",
+            "日記士多",
+            "Don Don Donki",
+            "大生生活超市",
+            "新鮮生活",
+            "GreenPrice",
+            "本灣水產",
+            "百佳超級市場",
+            "FUSION",
+            "TASTE",
+            "TASTE x FRESH",
+            "INTERNATIONAL",
+            "food le parc",
+            "GOURMET",
+            "GREAT FOOD HALL",
+            "多來買"
+          ],
+          "家居用品": [
+            "at.home",
+            "生活提案",
+            "生活工房",
+            "Jakewell",
+            "JHC真好城",
+            "KeyChain",
+            "生活館",
+            "生活廊",
+            "蓆夢思",
+            "歐化寶",
+            "歐化傢俬"
+          ],
+          "電器": [
+            "生活影音",
+            "百老滙",
+            "BRUNO",
+            "中原電器",
+            "豐澤",
+            "J SELECT",
+            "人気电器店",
+            "Panasonic陳列室",
+            "Price網購",
+            "三星",
+            "蘇寧",
+            "偉明電業",
+            "惠而浦網上商店W-Mall",
+            "衛訊",
+            "友和 YOHO"
+          ],
+          "電訊公司": [
+            "1O1O",
+            "3香港",
+            "3SUPREME",
+            "csl",
+            "Club Sim",
+            "HKT 家居電話",
+            "MO+",
+            "網上行",
+            "Now TV",
+            "SmarTone"
+          ],
+          "寵物護理": [
+            "犬家莊",
+            "寵物健康工房",
+            "樂高寵物",
+            "寵寵線",
+            "PETAMO",
+            "Petmium寵物百貨",
+            "PETSCO",
+            "寵物網",
+            "柏靈頓獸醫寵物用品",
+            "Q-Pets",
+            "紅蘿蔔",
+            "The Dog’s Garden",
+            "Three Little Meow"
+          ]
+        },
+        "requires_choice": true,
+        "rate_if_not_chosen_pct": 0.4,
+        "merchants_en": {
+          "Supermarkets": [
+            "759 Store",
+            "Big C",
+            "Day Day Store",
+            "Don Don Donki",
+            "DS GROCERIES",
+            "FRESH",
+            "GreenPrice",
+            "Hong Kong Flavour",
+            "PARKnSHOP",
+            "FUSION",
+            "TASTE",
+            "TASTE x FRESH",
+            "INTERNATIONAL",
+            "food le parc",
+            "GOURMET",
+            "GREAT FOOD HALL",
+            "$mart"
+          ],
+          "Home and Furniture": [
+            "at.home",
+            "City Life",
+            "Home+ By Ella",
+            "Jakewell",
+            "Japan Home Centre (JHC)",
+            "KeyChain",
+            "Life Kan",
+            "Life@HOME",
+            "SIMMONS",
+            "Ulfenbo",
+            "Ulferts"
+          ],
+          "Electronic Appliances": [
+            "AV Life",
+            "BROADWAY",
+            "BRUNO",
+            "Chung Yuen Electrical",
+            "FORTRESS",
+            "J SELECT",
+            "Ninki Denki",
+            "Panasonic Showroom",
+            "Price.com.hk",
+            "Samsung",
+            "Suning",
+            "Wai Ming Electrical",
+            "Whirlpool Official Online Store W-Mall",
+            "Wilson Communications",
+            "YOHO"
+          ],
+          "Telecom Companies": [
+            "1O1O",
+            "3HK",
+            "3SUPREME",
+            "csl",
+            "Club Sim",
+            "HKT HOME PHONE",
+            "MO+",
+            "NETVIGATOR",
+            "Now TV",
+            "SmarTone"
+          ],
+          "Pet Care": [
+            "DoggyHouse",
+            "Fovever Pets",
+            "Logo Pet",
+            "Pet Line",
+            "PETAMO",
+            "Petmium Superstore",
+            "PETSCO",
+            "PetsOrder",
+            "Pettington",
+            "Q-Pets",
+            "Red Carrot",
+            "The Dog’s Garden",
+            "Three Little Meow"
+          ]
+        }
+      },
+      {
+        "name": "賞購物",
+        "name_en": "Shopping",
+        "site_cats": [
+          "購物"
+        ],
+        "rate_pct": 2.4,
+        "rate_note": "揀咗（5X 全放呢類）：2.4%｜冇揀：0.4%",
+        "desc": "指定商戶：百貨公司、書店、潮流服飾／配件、護膚美妝、保健護理、其他（只限名單上商戶嘅香港分店，百貨公司專櫃及特賣場除外）",
+        "merchants": {
+          "百貨公司": [
+            "AEON",
+            "AEON STYLE",
+            "AEON SUPERMARKET",
+            "APITA",
+            "中藝（香港）",
+            "C生活",
+            "千色Citistore",
+            "city'super",
+            "city'super neighbourhood",
+            "city'super LOG-ON",
+            "HKTVmall",
+            "HARVEY NICHOLS",
+            "Living PLAZA by AEON",
+            "LOG-ON",
+            "MARKS & SPENCER",
+            "Mono Mono",
+            "先施百貨",
+            "崇光百貨",
+            "UNY 生活創富",
+            "永安百貨",
+            "一田"
+          ],
+          "書店": [
+            "中華書局",
+            "誠品書店",
+            "三聯書店",
+            "商務印書館"
+          ],
+          "潮流服飾 / 配件": [
+            "7 For All Mankind",
+            "agnès b.",
+            "BIRKENSTOCK",
+            "Brooks Brothers",
+            "Club Monaco",
+            "Columbia",
+            "Crocs",
+            "DECATHLON",
+            "ECCO",
+            "eGG Optical Boutique",
+            "Go Wild",
+            "GU",
+            "MISCH MASCH",
+            "NICAL",
+            "眼鏡88",
+            "ORiental Traffic",
+            "WA ORiental Traffic",
+            "ROCKPORT",
+            "SKECHERS",
+            "SPORT b.",
+            "Teva",
+            "Theory",
+            "TWIST",
+            "UGG",
+            "ZALORA",
+            "Zoff"
+          ],
+          "護膚美妝": [
+            "@cosme STORE",
+            "BEAUTY AVENUE",
+            "法國嬌蘭",
+            "IPSA",
+            "JOYCE BEAUTY",
+            "mtm labo",
+            "TIME by mtm labo",
+            "SPA by mtm labo",
+            "NARS",
+            "莎莎",
+            "Serge Lutens",
+            "SHISEIDO",
+            "雪花秀"
+          ],
+          "保健護理": [
+            "南北行",
+            "OSIM",
+            "OTO",
+            "SLOWOOD",
+            "維特健靈",
+            "位元堂",
+            "屈臣氏"
+          ],
+          "其他": [
+            "Afterschool",
+            "agnes b. FLEURISTE",
+            "Cantevole",
+            "CASETiFY",
+            "La Bohéme",
+            "ROYCE'",
+            "玩具“反”斗城",
+            "屈臣氏酒窖"
+          ]
+        },
+        "requires_choice": true,
+        "rate_if_not_chosen_pct": 0.4,
+        "merchants_en": {
+          "Department Store": [
+            "AEON",
+            "AEON STYLE",
+            "AEON SUPERMARKET",
+            "APITA",
+            "Chinese Arts & Crafts (H.K.)",
+            "Citilife",
+            "Citistore",
+            "city'super",
+            "city'super neighbourhood",
+            "city'super LOG-ON",
+            "HARVEY NICHOLS",
+            "HKTVmall",
+            "Living PLAZA by AEON",
+            "LOG-ON",
+            "MARKS & SPENCER",
+            "Mono Mono",
+            "Sincere Department Store",
+            "SOGO",
+            "UNY",
+            "Wing On Department Stores / Wing On Plus",
+            "YATA"
+          ],
+          "Bookstores": [
+            "Chung Hwa Book",
+            "eslite bookstore",
+            "Joint Publishing",
+            "The Commercial Press"
+          ],
+          "Fashion / Accessories": [
+            "7 For All Mankind",
+            "agnès b.",
+            "BIRKENSTOCK",
+            "Brooks Brothers",
+            "Club Monaco",
+            "Columbia",
+            "Crocs",
+            "DECATHLON",
+            "ECCO",
+            "eGG Optical Boutique",
+            "Go Wild",
+            "GU",
+            "MISCH MASCH",
+            "NICAL",
+            "OPTICAL 88",
+            "ORiental Traffic",
+            "WA ORiental Traffic",
+            "ROCKPORT",
+            "SKECHERS",
+            "SPORT b.",
+            "Teva",
+            "Theory",
+            "TWIST",
+            "UGG",
+            "ZALORA",
+            "Zoff"
+          ],
+          "Beauty": [
+            "@cosme STORE",
+            "BEAUTY AVENUE",
+            "GUERLAIN",
+            "IPSA",
+            "JOYCE BEAUTY",
+            "mtm labo",
+            "TIME by mtm labo",
+            "SPA by mtm labo",
+            "NARS",
+            "Sa Sa",
+            "Serge Lutens",
+            "SHISEIDO",
+            "Sulwhasoo"
+          ],
+          "Wellness Grocery": [
+            "Nam Pei Hong",
+            "OSIM",
+            "OTO",
+            "SLOWOOD",
+            "Vita Green",
+            "Wai Yuen Tong",
+            "Watsons"
+          ],
+          "Others": [
+            "Afterschool",
+            "agnes b. FLEURISTE",
+            "Cantevole",
+            "CASETiFY",
+            "La Bohéme",
+            "ROYCE'",
+            "Toys\"R\"Us",
+            "Watson's Wine"
+          ]
+        }
+      }
+    ],
+    "merchant_list_url": "https://www.hsbc.com.hk/zh-hk/credit-cards/rewards/your-choice/",
+    "promo_url": "https://www.hsbc.com.hk/zh-hk/credit-cards/rewards/your-choice/",
+    "changes": null
+  },
+  {
     "id": "hsbc-gold-welcome",
     "bank": "滙豐 HSBC",
     "bank_key": "hsbc",
@@ -2987,7 +5593,7 @@
         "url": "https://www.hsbc.com.hk/content/dam/hsbc/hk/docs/credit-cards/key-fact-statement.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -3051,7 +5657,7 @@
         "url": "https://www.hangseng.com/content/dam/hase/rwd/personal/cards/pdfs/Credit_Card_KFS.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -3116,7 +5722,7 @@
         "url": "https://www.hangseng.com/content/dam/hase/rwd/personal/cards/pdfs/Credit_Card_KFS.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": {
@@ -3182,7 +5788,7 @@
         "url": "https://www.hangseng.com/content/dam/hase/rwd/personal/cards/pdfs/Credit_Card_KFS.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -3247,7 +5853,7 @@
         "url": "https://www.hangseng.com/content/dam/hase/rwd/personal/cards/pdfs/Credit_Card_KFS.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": {
@@ -3301,7 +5907,7 @@
     "source_url": "https://www.hangseng.com/content/dam/hase/rwd/personal/cards/pdfs/enjoy_feature.pdf",
     "source_label": "迎新 PDF",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -3361,7 +5967,7 @@
         "url": "https://av.sc.com/hk/content/docs/hk-cc-smartcard-kfs.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": {
@@ -3433,7 +6039,7 @@
         "url": "https://www.sc.com/hk/zh/credit-cards/cathay/fanfest/"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -3505,7 +6111,7 @@
         "url": "https://av.sc.com/hk/content/docs/hk-cc-cx-overseas-spending-offer-tnc-26q3.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -3559,7 +6165,7 @@
         "url": "https://av.sc.com/hk/content/docs/hk-cc-tncs-downloadnow.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -3613,7 +6219,7 @@
         "url": "https://av.sc.com/hk/content/docs/hk-cc-tncs-downloadnow.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -3647,9 +6253,9 @@
       "上限低，約 HK$3,260 就爆"
     ],
     "caps": null,
-    "validity_text": "申請推廣期至 31/12/2026",
+    "validity_text": "申請推廣期至 31/12/2027",
     "start_date": null,
-    "expiry_date": "2026-12-31",
+    "expiry_date": "2027-12-31",
     "rebate_pct": null,
     "hkd_per_mile": null,
     "welcome_value_hkd": 500,
@@ -3671,7 +6277,7 @@
         "url": "https://www.bochk.com/dam/boccreditcard/chillcard/chill_wg_tc.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -3684,7 +6290,16 @@
     "registration_deadline": null,
     "registration_note_zh": null,
     "registration_confirmed": null,
-    "promo_url": "https://www.bochk.com/dam/boccreditcard/chillcard/chi/index.html"
+    "promo_url": "https://www.bochk.com/dam/boccreditcard/chillcard/chi/index.html",
+    "changes": [
+      {
+        "date": "2026-12-31",
+        "field": "validity",
+        "old_zh": "至 31/12/2026",
+        "new_zh": "至 31/12/2027",
+        "source_url": "https://www.bochk.com/dam/boccreditcard/chillcard/chill_wg_tc.pdf"
+      }
+    ]
   },
   {
     "id": "boc-chill-rewards",
@@ -3707,9 +6322,9 @@
       "上限低，約 HK$3,260 就爆"
     ],
     "caps": "5%／10% 額外回贈每月合共上限 HK$150",
-    "validity_text": "推廣期至 31/12/2026",
+    "validity_text": "推廣期至 30/06/2027（以交易日期為準）",
     "start_date": null,
-    "expiry_date": "2026-12-31",
+    "expiry_date": "2027-06-30",
     "rebate_pct": 10,
     "hkd_per_mile": null,
     "welcome_value_hkd": null,
@@ -3731,7 +6346,7 @@
         "url": "https://www.bochk.com/dam/boccreditcard/chillcard/chill_wg_tc.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": {
@@ -3746,7 +6361,16 @@
     "registration_url": null,
     "registration_deadline": null,
     "registration_note_zh": null,
-    "registration_confirmed": null
+    "registration_confirmed": null,
+    "changes": [
+      {
+        "date": "2026-12-31",
+        "field": "validity",
+        "old_zh": "至 31/12/2026",
+        "new_zh": "至 30/06/2027",
+        "source_url": "https://www.bochk.com/dam/boccreditcard/chillcard/chill_offer_tnc_tc.pdf"
+      }
+    ]
   },
   {
     "id": "boc-chill-plat-welcome",
@@ -3762,16 +6386,16 @@
       "迎新",
       "現金回贈"
     ],
-    "summary_zh": "申請至 31/12/2026。發卡當月及之後 2 個月啟動實體卡並累積簽滿 HK$3,000 → HK$300 現金回贈。經指定連結 www.bochk.com/s/a/chillmp662 或分行申請之本地全日制大學學生，可另享限時額外 HK$300（合共最高 HK$600；限時額外推廣 21/7–31/12/2026）。BoC Pay+、AlipayHK、WeChat Pay HK 唔計。",
+    "summary_zh": "申請至 31/12/2027。發卡當月及之後 2 個月啟動實體卡並累積簽滿 HK$3,000 → HK$300 現金回贈。經指定連結 www.bochk.com/s/a/chillmp662 或分行申請之本地全日制大學學生，可另享限時額外 HK$300（合共最高 HK$600；限時額外推廣 21/7–31/12/2026）。BoC Pay+、AlipayHK、WeChat Pay HK 唔計。",
     "key_terms": [
       "基本迎新 HK$300（簽滿 HK$3,000）；學生經指定連結／分行可另加限時額外 HK$300",
       "過去 12 個月唔可以持有或取消過任何中銀信用卡主卡",
       "BoC Pay+、AlipayHK、WeChat Pay HK 唔計"
     ],
     "caps": "基本迎新 HK$300；限時額外另 HK$300（合共最高 HK$600）",
-    "validity_text": "申請推廣期至 2026年12月31日；限時額外迎新 2026年7月21日至2026年12月31日",
+    "validity_text": "申請推廣期至 2027年12月31日；限時額外迎新 2026年7月21日至2026年12月31日",
     "start_date": null,
-    "expiry_date": "2026-12-31",
+    "expiry_date": "2027-12-31",
     "rebate_pct": null,
     "hkd_per_mile": null,
     "welcome_value_hkd": 600,
@@ -3797,7 +6421,7 @@
         "url": "https://www.bochk.com/tc/creditcard/details/chillcard.html"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-19",
     "source_type": "official",
     "cat_rates": null,
@@ -3810,7 +6434,16 @@
     "registration_deadline": null,
     "registration_note_zh": null,
     "registration_confirmed": null,
-    "promo_url": "https://www.bochk.com/tc/creditcard/promotions/offers/chillpower.html"
+    "promo_url": "https://www.bochk.com/tc/creditcard/promotions/offers/chillpower.html",
+    "changes": [
+      {
+        "date": "2026-12-31",
+        "field": "validity",
+        "old_zh": "至 31/12/2026",
+        "new_zh": "至 31/12/2027",
+        "source_url": "https://www.bochk.com/dam/boccreditcard/chillcard/chill_wg_tc.pdf"
+      }
+    ]
   },
   {
     "id": "boc-chill-plat-rewards",
@@ -3834,9 +6467,9 @@
       "BoC Pay+、AlipayHK、WeChat Pay HK 唔計"
     ],
     "caps": "4%／8% 額外回贈每月合共上限 HK$150",
-    "validity_text": "推廣期至 2026年12月31日",
+    "validity_text": "推廣期至 30/06/2027（以交易日期為準）",
     "start_date": null,
-    "expiry_date": "2026-12-31",
+    "expiry_date": "2027-06-30",
     "rebate_pct": 8,
     "hkd_per_mile": null,
     "welcome_value_hkd": null,
@@ -3854,7 +6487,7 @@
         "url": "https://www.bochk.com/tc/creditcard/details/chillcard.html"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-19",
     "source_type": "official",
     "cat_rates": {
@@ -3869,7 +6502,16 @@
     "registration_url": null,
     "registration_deadline": null,
     "registration_note_zh": null,
-    "registration_confirmed": null
+    "registration_confirmed": null,
+    "changes": [
+      {
+        "date": "2026-12-31",
+        "field": "validity",
+        "old_zh": "至 31/12/2026",
+        "new_zh": "至 30/06/2027",
+        "source_url": "https://www.bochk.com/dam/boccreditcard/chillcard/chill_offer_tnc_tc.pdf"
+      }
+    ]
   },
   {
     "id": "p-boc-chill-plat-tuition",
@@ -3916,7 +6558,7 @@
         "url": "https://www.bochk.com/tc/creditcard/details/chillcard.html"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-19",
     "source_type": "official",
     "cat_rates": {
@@ -3973,7 +6615,7 @@
         "url": "https://www.bochk.com/dam/boccreditcard/cheerscard/chi/index.html"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -4030,7 +6672,7 @@
         "url": "https://www.bochk.com/dam/boccreditcard/cheerscard/chi/index.html"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -4088,7 +6730,7 @@
         "url": "https://www.bochk.com/dam/boccreditcard/latestpromotions/gobill26/tnc_tc.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -4148,7 +6790,7 @@
         "url": "https://www.bochk.com/dam/boccreditcard/latestpromotions/gobill26/tnc_tc.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "rebate_cap_hkd": 100,
@@ -4181,9 +6823,9 @@
       "禮券只可喺 SOGO 用"
     ],
     "caps": null,
-    "validity_text": "申請推廣期至 31/12/2026",
+    "validity_text": "申請推廣期至 31/12/2027",
     "start_date": null,
-    "expiry_date": "2026-12-31",
+    "expiry_date": "2027-12-31",
     "rebate_pct": null,
     "hkd_per_mile": null,
     "welcome_value_hkd": 500,
@@ -4196,7 +6838,7 @@
     "source_url": "https://www.bochk.com/dam/boccreditcard/sogo_doc/sogocard_tnc_tc.pdf",
     "source_label": "條款 PDF",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -4209,7 +6851,16 @@
     "registration_deadline": null,
     "registration_note_zh": null,
     "registration_confirmed": null,
-    "promo_url": "https://www.bochk.com/dam/boccreditcard/sogo_doc/sogocard_tnc_tc.pdf"
+    "promo_url": "https://www.bochk.com/dam/boccreditcard/sogo_doc/sogocard_tnc_tc.pdf",
+    "changes": [
+      {
+        "date": "2026-12-31",
+        "field": "validity",
+        "old_zh": "至 31/12/2026",
+        "new_zh": "至 31/12/2027",
+        "source_url": "https://www.bochk.com/dam/boccreditcard/sogo_doc/sogocard_tnc_tc.pdf"
+      }
+    ]
   },
   {
     "id": "boc-sogo-rewards",
@@ -4227,12 +6878,13 @@
     ],
     "summary_zh": "SOGO 指定商戶優惠及迎新手機簽賬回贈（詳見官方條款）。",
     "key_terms": [
-      "禮券只可喺 SOGO 用"
+      "禮券只可喺 SOGO 用",
+      "手機支付優惠只包括 Apple Pay／Google Pay／Samsung Pay"
     ],
     "caps": null,
-    "validity_text": "未有列明",
+    "validity_text": "產品優惠推廣期至 31/12/2027",
     "start_date": null,
-    "expiry_date": null,
+    "expiry_date": "2027-12-31",
     "rebate_pct": null,
     "hkd_per_mile": null,
     "welcome_value_hkd": null,
@@ -4245,7 +6897,7 @@
     "source_url": "https://www.bochk.com/dam/boccreditcard/sogo_doc/sogocard_tnc_tc.pdf",
     "source_label": "條款 PDF",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -4257,7 +6909,16 @@
     "registration_url": null,
     "registration_deadline": null,
     "registration_note_zh": null,
-    "registration_confirmed": null
+    "registration_confirmed": null,
+    "changes": [
+      {
+        "date": "2026-12-31",
+        "field": "validity",
+        "old_zh": "SOGO 產品優惠至 31/12/2026",
+        "new_zh": "SOGO 產品優惠至 31/12/2027",
+        "source_url": "https://www.bochk.com/dam/boccreditcard/sogo_doc/sogocard_tnc_tc.pdf"
+      }
+    ]
   },
   {
     "id": "boc-bliss-welcome",
@@ -4273,17 +6934,21 @@
       "迎新",
       "現金回贈"
     ],
-    "summary_zh": "迎新手機簽賬 10% 回贈，最高 HK$800。",
-    "key_terms": [],
+    "summary_zh": "發卡當月及之後 2 個月啟動信用卡，累積合資格簽賬滿 HK$8,000 → HK$800 現金回贈。",
+    "key_terms": [
+      "電子錢包（包括 BoC Pay+、AlipayHK、WeChat Pay HK）等交易唔計",
+      "中銀 Bliss Card 不適用於學生申請",
+      "發卡後 12 個月內取消主卡賬戶，卡公司可扣回迎新"
+    ],
     "caps": null,
-    "validity_text": "申請推廣期至 31/12/2026",
+    "validity_text": "申請推廣期至 31/12/2027",
     "start_date": null,
-    "expiry_date": "2026-12-31",
+    "expiry_date": "2027-12-31",
     "rebate_pct": null,
     "hkd_per_mile": null,
     "welcome_value_hkd": 800,
     "welcome_miles": null,
-    "min_spend_hkd": null,
+    "min_spend_hkd": 8000,
     "annual_fee_hkd": null,
     "annual_fee_note": null,
     "fx_fee_pct": 1.95,
@@ -4296,7 +6961,7 @@
         "url": "https://www.bochk.com/dam/boccreditcard/BLISS_WG_TnC_TC.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -4309,7 +6974,23 @@
     "registration_deadline": null,
     "registration_note_zh": null,
     "registration_confirmed": null,
-    "promo_url": "https://www.bochk.com/dam/boccreditcard/blisscard/chi/index.html"
+    "promo_url": "https://www.bochk.com/dam/boccreditcard/blisscard/chi/index.html",
+    "changes": [
+      {
+        "date": "2026-12-31",
+        "field": "validity",
+        "old_zh": "至 31/12/2026",
+        "new_zh": "至 31/12/2027",
+        "source_url": "https://www.bochk.com/dam/boccreditcard/BLISS_WG_TnC_TC.pdf"
+      },
+      {
+        "date": "2026-12-31",
+        "field": "welcome",
+        "old_zh": "迎新手機簽賬 10% 回贈，最高 HK$800",
+        "new_zh": "累積合資格簽賬滿 HK$8,000 → HK$800 現金回贈",
+        "source_url": "https://www.bochk.com/dam/boccreditcard/BLISS_WG_TnC_TC.pdf"
+      }
+    ]
   },
   {
     "id": "boc-bliss-rewards",
@@ -4343,7 +7024,7 @@
     "source_url": "https://www.bochk.com/dam/boccreditcard/blisscard/chi/index.html",
     "source_label": "產品頁",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -4402,7 +7083,7 @@
         "url": "https://www.citibank.com.hk/english/credit-cards/pdf/fee-schedule.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -4463,7 +7144,7 @@
         "url": "https://www.citibank.com.hk/english/credit-cards/pdf/fee-schedule.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": {
@@ -4524,7 +7205,7 @@
         "url": "https://www.citibank.com.hk/english/credit-cards/pdf/fee-schedule.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -4584,7 +7265,7 @@
         "url": "https://www.citibank.com.hk/english/credit-cards/pdf/fee-schedule.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -4641,7 +7322,7 @@
         "url": "https://www.citibank.com.hk/english/credit-cards/pdf/fee-schedule.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -4695,7 +7376,7 @@
         "url": "https://www.citibank.com.hk/chinese/credit-cards/premiermiles-card-tnc/"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -4749,7 +7430,7 @@
         "url": "https://www.citibank.com.hk/chinese/credit-cards/welcome-offers/tnc/"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -4802,7 +7483,7 @@
         "url": "https://www.citibank.com.hk/chinese/credit-cards/welcome-offers/tnc/"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -4860,7 +7541,7 @@
         "url": "https://www.citibank.com.hk/english/credit-cards/pdf/fee-schedule.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -4919,7 +7600,7 @@
         "url": "https://www.citibank.com.hk/english/credit-cards/pdf/fee-schedule.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": {
@@ -4975,7 +7656,7 @@
         "url": "https://www.citibank.com.hk/chinese/credit-cards/pdf/citi-the-club/terms-and-conditions.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -5021,7 +7702,7 @@
     "source_url": "https://www.citibank.com.hk/chinese/credit-cards/welcome-offers/tnc/",
     "source_label": "Citi 迎新條款",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -5075,7 +7756,7 @@
     "source_url": "https://www.cncbinternational.com/_document/personal/motion_credit_card/tc/motion_cardcvp_tnc_tc.pdf",
     "source_label": "Motion 回贈條款 PDF",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": {
@@ -5130,7 +7811,7 @@
     "source_url": "https://www.cncbinternational.com/_document/personal/credit-cards/gba_10percent_tncs_tc.pdf",
     "source_label": "大灣區回贈條款 PDF",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -5186,7 +7867,7 @@
         "url": "https://www.cncbinternational.com/personal/credit-cards/hka_welcome_tnc_tc.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -5244,7 +7925,7 @@
         "url": "https://www.cncbinternational.com/personal/promotions/hka_credit_card/tc/index.html"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -5312,7 +7993,7 @@
         "url": "https://www.dbs.com.hk/iwov-resources/pdf/creditcards/welcome-tnc-en26Q4.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -5394,7 +8075,7 @@
         "url": "https://www.dbs.com.hk/iwov-resources/pdf/creditcards/welcome-tnc-en26Q4.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -5455,7 +8136,7 @@
         "url": "https://www.dbs.com.hk/iwov-resources/pdf/creditcards/welcome-tnc-en26Q4.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -5524,7 +8205,7 @@
         "url": "https://www.dbs.com.hk/iwov-resources/pdf/creditcards/welcome-tnc-en26Q4.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -5585,7 +8266,7 @@
         "url": "https://www.dbs.com.hk/iwov-resources/pdf/creditcards/welcome-tnc-en26Q4.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -5654,7 +8335,7 @@
         "url": "https://www.dbs.com.hk/iwov-resources/pdf/creditcards/welcome-tnc-en26Q4.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -5684,7 +8365,6 @@
     ],
     "summary_zh": "新客戶發卡後 3 個月內簽 HK$5,000 → HK$500 現金回贈；簽賬期內成功申請 Flexi Shopping 分期再額外 HK$100（合共 HK$600）。申請推廣期 06/10/2026–06/01/2027。",
     "key_terms": [
-      "只限星期三，單筆 HK$300",
       "新客戶：發卡後 3 個月內簽滿要求，並要下載 DBS Card+、登記及啟動帳戶同確認實體新卡",
       "額外迎新：簽賬期內成功申請一次 Flexi Shopping 分期（金額期數不限）；唔達簽賬要求都可獨立獲得",
       "現有客戶：3 個月內經 DBS Card+ 確認實體新卡，享 HK$50「一扣即享」（單筆 HK$200 或以上零售簽賬）",
@@ -5703,19 +8383,15 @@
     "annual_fee_note": null,
     "fx_fee_pct": 1.95,
     "requires_registration": false,
-    "source_url": "https://www.dbs.com.hk/iwov-resources/pdf/creditcards/TnC_CV_SuperWed2026_zh_Jul-Dec26.pdf",
-    "source_label": "Super Wed 條款 PDF",
+    "source_url": "https://www.dbs.com.hk/iwov-resources/pdf/creditcards/welcome-tnc-zh26Q4.pdf",
+    "source_label": "迎新條款 PDF（2026Q4）",
     "extra_sources": [
-      {
-        "label": "迎新條款 PDF（2026Q4）",
-        "url": "https://www.dbs.com.hk/iwov-resources/pdf/creditcards/welcome-tnc-zh26Q4.pdf"
-      },
       {
         "label": "迎新條款 PDF（2026Q4，英文版，以英文版為準）",
         "url": "https://www.dbs.com.hk/iwov-resources/pdf/creditcards/welcome-tnc-en26Q4.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -5728,7 +8404,7 @@
     "registration_deadline": null,
     "registration_note_zh": null,
     "registration_confirmed": null,
-    "promo_url": "https://www.dbs.com.hk/iwov-resources/pdf/creditcards/TnC_CV_SuperWed2026_zh_Jul-Dec26.pdf",
+    "promo_url": "https://www.dbs.com.hk/iwov-resources/pdf/creditcards/welcome-tnc-zh26Q4.pdf",
     "changes": [
       {
         "date": "2026-10-06",
@@ -5740,65 +8416,6 @@
         "note_zh": "迎新金額不變：發卡後 3 個月內簽 HK$5,000 → HK$500 現金回贈，成功申請 Flexi Shopping 分期再加 HK$100。"
       }
     ]
-  },
-  {
-    "id": "dbs-compass-rewards",
-    "bank": "星展 DBS",
-    "bank_key": "dbs",
-    "issuer_type": "銀行",
-    "card": "DBS COMPASS VISA",
-    "card_id": "dbs-compass",
-    "card_type": "現金回贈卡",
-    "offer_type": "簽賬回贈",
-    "title": "DBS COMPASS VISA 簽賬回贈",
-    "categories": [
-      "現金回贈",
-      "超市"
-    ],
-    "summary_zh": "逢星期三超市 8%（03/06–30/12/2026）",
-    "key_terms": [
-      "只限星期三，單筆 HK$300"
-    ],
-    "caps": "逢星期三超市 8%：每月首 HK$2,000，單筆滿 HK$300",
-    "validity_text": "逢星期三超市 8% 03/06/2026–30/12/2026",
-    "start_date": null,
-    "expiry_date": "2026-12-30",
-    "rebate_pct": 8,
-    "hkd_per_mile": null,
-    "welcome_value_hkd": null,
-    "welcome_miles": null,
-    "min_spend_hkd": null,
-    "annual_fee_hkd": null,
-    "annual_fee_note": null,
-    "fx_fee_pct": 1.95,
-    "requires_registration": true,
-    "source_url": "https://www.dbs.com.hk/iwov-resources/pdf/creditcards/TnC_CV_SuperWed2026_zh_Jul-Dec26.pdf",
-    "source_label": "Super Wed 條款 PDF",
-    "extra_sources": [
-      {
-        "label": "迎新條款 PDF（2026Q4）",
-        "url": "https://www.dbs.com.hk/iwov-resources/pdf/creditcards/welcome-tnc-zh26Q4.pdf"
-      },
-      {
-        "label": "迎新條款 PDF（2026Q4，英文版，以英文版為準）",
-        "url": "https://www.dbs.com.hk/iwov-resources/pdf/creditcards/welcome-tnc-en26Q4.pdf"
-      }
-    ],
-    "last_checked": "2026-12-30",
-    "added_date": "2026-10-03",
-    "source_type": "official",
-    "cat_rates": {
-      "超市": 8
-    },
-    "rebate_cap_hkd": 160,
-    "cap_period": "月",
-    "min_spend_for_rate_hkd": null,
-    "registration_method": "app",
-    "registration_app": "DBS Card+",
-    "registration_url": null,
-    "registration_deadline": null,
-    "registration_note_zh": "📱 要先安裝 DBS Card+ App、登記帳戶並開啟「一扣即享」通知，簽賬後喺 App 撳「一扣即享」",
-    "registration_confirmed": true
   },
   {
     "id": "bea-wmc-welcome",
@@ -5832,7 +8449,7 @@
     "source_url": "https://www.hkbea.com/pdf/tc/credit-card/wmc_tnc_tc.pdf",
     "source_label": "條款 PDF",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -5884,7 +8501,7 @@
         "url": "https://www.hkbea.com/pdf/tc/credit-card/goalst_tnc_tc.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -5931,7 +8548,7 @@
     "source_url": "https://www.hkbea.com/html/tc/bea-unionpay-dual-currency-diamond-card.html",
     "source_label": "東亞銀聯雙幣鑽石卡產品頁",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -5989,7 +8606,7 @@
         "url": "https://www.aeon.com.hk/tc/pdf/credit-card/AEONCARDWAKUWAKU_WO_TC.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -6050,7 +8667,7 @@
         "url": "https://www.aeon.com.hk/tc/pdf/credit-card/AEONCARDWAKUWAKU_WO_TC.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": {
@@ -6101,7 +8718,7 @@
     "source_url": "https://www.aeon.com.hk/tc/privilege/promotion_welcomeoffer_0325.html",
     "source_label": "迎新頁",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -6155,7 +8772,7 @@
         "url": "https://www.aeon.com.hk/tc/privilege/creditcard-purple.html"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": {
@@ -6210,7 +8827,7 @@
     "source_url": "https://www.aeon.com.hk/tc/privilege/promotion_purplejcb.html",
     "source_label": "推廣頁",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -6280,7 +8897,7 @@
         "url": "https://www.primecredit.com/credit-card/"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -6335,7 +8952,7 @@
         "url": "https://www.primecredit.com/wp-content/uploads/2026/06/EarnMORE-Acq-_20260701_MKT_Web.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -6386,7 +9003,7 @@
         "url": "https://www.primecredit.com/credit-card/"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -6450,7 +9067,7 @@
         "url": "https://mox.com/zh/moxplus/"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": {
@@ -6505,7 +9122,7 @@
         "url": "https://www.americanexpress.com/hk/en/credit-cards/explorer-credit-card/"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -6569,7 +9186,7 @@
         "url": "https://www.americanexpress.com/hk/en/credit-cards/explorer-credit-card/"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -6602,9 +9219,9 @@
       "AE 接受商戶較少"
     ],
     "caps": null,
-    "validity_text": "未有列明",
+    "validity_text": "申請推廣期至 31/03/2027（須於該日或之前收到申請並成功批核）",
     "start_date": null,
-    "expiry_date": null,
+    "expiry_date": "2027-03-31",
     "rebate_pct": null,
     "hkd_per_mile": null,
     "welcome_value_hkd": 600,
@@ -6622,7 +9239,7 @@
         "url": "https://www.americanexpress.com/content/dam/amex/hk/ch/staticassets/pdf/BlueCash_Welcome_Offers_Terms_and_Conditions_CH.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -6635,7 +9252,16 @@
     "registration_deadline": null,
     "registration_note_zh": null,
     "registration_confirmed": null,
-    "promo_url": "https://www.americanexpress.com/hk/en/credit-cards/blue-cash-credit-card/"
+    "promo_url": "https://www.americanexpress.com/hk/en/credit-cards/blue-cash-credit-card/",
+    "changes": [
+      {
+        "date": "2026-12-31",
+        "field": "validity",
+        "old_zh": "先前條款列明至 31/12/2026",
+        "new_zh": "至 31/03/2027",
+        "source_url": "https://www.americanexpress.com/content/dam/amex/hk/ch/staticassets/pdf/BlueCash_Welcome_Offers_Terms_and_Conditions_CH.pdf"
+      }
+    ]
   },
   {
     "id": "ae-bluecash-rewards",
@@ -6675,7 +9301,7 @@
         "url": "https://www.americanexpress.com/content/dam/amex/hk/ch/staticassets/pdf/BlueCash_Welcome_Offers_Terms_and_Conditions_CH.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -6721,7 +9347,7 @@
     "source_url": "https://www.americanexpress.com/hk/en/credit-cards/platinum-credit-card/",
     "source_label": "產品頁",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -6780,7 +9406,7 @@
     "source_url": "https://www.americanexpress.com/hk/en/credit-cards/platinum-credit-card/",
     "source_label": "產品頁",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -6827,7 +9453,7 @@
     "source_url": "https://www.americanexpress.com/hk/en/credit-cards/platinum-card/",
     "source_label": "產品頁",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -6877,7 +9503,7 @@
     "source_url": "https://www.americanexpress.com/hk/en/credit-cards/platinum-card/",
     "source_label": "產品頁",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -6922,7 +9548,7 @@
     "source_url": "https://www.americanexpress.com/hk/en/credit-cards/essential-credit-card/",
     "source_label": "產品頁",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -6970,7 +9596,7 @@
     "source_url": "https://www.americanexpress.com/hk/en/credit-cards/essential-credit-card/",
     "source_label": "產品頁",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -7016,7 +9642,7 @@
     "source_url": "https://www.fubonbank.com.hk/tc/cards/credit-card-products/inshopbackcard.html",
     "source_label": "產品頁",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -7073,7 +9699,7 @@
     "source_url": "https://www.fubonbank.com.hk/tc/cards/credit-card-products/inshopbackcard.html",
     "source_label": "產品頁",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": {
@@ -7121,7 +9747,7 @@
     "source_url": "https://www.fubonbank.com.hk/tc/cards/credit-card-products/fubon-credit-card.html",
     "source_label": "產品頁",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -7178,7 +9804,7 @@
     "source_url": "https://www.fubonbank.com.hk/tc/cards/credit-card-products/fubon-credit-card.html",
     "source_label": "產品頁",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -7224,7 +9850,7 @@
     "source_url": "https://www.dahsing.com/pdf/credit_card/cc_oneplus_tnc_tc.pdf",
     "source_label": "ONE+ 條款及迎新條款 PDF",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -7270,7 +9896,7 @@
     "source_url": "https://www.dahsing.com/pdf/credit_card/cc_oneplus_tnc_tc.pdf",
     "source_label": "ONE+ 條款及迎新條款 PDF",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -7321,7 +9947,7 @@
         "url": "https://www.dahsing.com/pdf/credit_card/cc_bacard_tnc_tc.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -7372,7 +9998,7 @@
         "url": "https://www.dahsing.com/pdf/credit_card/cc_bacard_tnc_tc.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -7418,7 +10044,7 @@
     "source_url": "https://www.dahsing.com/html/tc/credit_card/card_products/co_brand/ana_card.html",
     "source_label": "產品頁",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -7464,7 +10090,7 @@
     "source_url": "https://www.dahsing.com/html/tc/credit_card/card_products/co_brand/ana_card.html",
     "source_label": "產品頁",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -7518,7 +10144,7 @@
         "url": "https://www.asia.ccb.com/hongkong_tc/personal/credit_cards/tnc_eye_welcome_gifts.html"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -7577,7 +10203,7 @@
         "url": "https://www.asia.ccb.com/hongkong_tc/personal/credit_cards/travo_tnc.html"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -7631,7 +10257,7 @@
         "url": "https://www.asia.ccb.com/hongkong_tc/personal/credit_cards/promotions/overseas_spending/index.html"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -7680,7 +10306,7 @@
     "source_url": "https://www.redhotoffers.hsbc.com.hk/tc/offer/everymile-spending-offer/",
     "source_label": "推廣頁",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -7729,7 +10355,7 @@
     "source_url": "https://www.hsbc.com.hk/zh-hk/credit-cards/products/unionpay-dual-currency-diamond/",
     "source_label": "產品頁",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -7761,12 +10387,13 @@
     "key_terms": [
       "額外 $100 +FUN Dollars 唔適用於香港中文大學醫院健康篩查套餐、醫美體驗或其他醫療健康產品",
       "每位主卡持卡人每個曆月最多獲發一次額外獎賞",
-      "換領同簽賬要喺同一日完成；已扣除嘅 $1 及 +FUN Dollars 不設退還"
+      "換領同簽賬要喺同一日完成；已扣除嘅 $1 及 +FUN Dollars 不設退還",
+      "額外獎賞分階段計算，每階段兌換名額有限，先到先得"
     ],
     "caps": "額外 $100 +FUN Dollars；每個曆月最多一次",
-    "validity_text": "03/09/2026–31/12/2026",
+    "validity_text": "03/09/2026–31/12/2027",
     "start_date": "2026-09-03",
-    "expiry_date": "2026-12-31",
+    "expiry_date": "2027-12-31",
     "rebate_pct": null,
     "hkd_per_mile": null,
     "welcome_value_hkd": null,
@@ -7779,7 +10406,7 @@
     "source_url": "https://www.hangseng.com/cms/emkt/pmo/grp04/p33/chi/index.html",
     "source_label": "推廣頁",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -7792,7 +10419,16 @@
     "registration_deadline": null,
     "registration_note_zh": null,
     "registration_confirmed": null,
-    "promo_url": "https://www.hangseng.com/cms/emkt/pmo/grp04/p33/chi/index.html"
+    "promo_url": "https://www.hangseng.com/cms/emkt/pmo/grp04/p33/chi/index.html",
+    "changes": [
+      {
+        "date": "2026-12-31",
+        "field": "validity",
+        "old_zh": "至 31/12/2026",
+        "new_zh": "至 31/12/2027",
+        "source_url": "https://www.hangseng.com/cms/emkt/pmo/grp04/p33/chi/index.html"
+      }
+    ]
   },
   {
     "id": "p-boc-kuangshang",
@@ -7841,7 +10477,7 @@
         "url": "https://www.bochk.com/tc/creditcard/promotions/offers/ms_2h26v.html"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -7919,7 +10555,7 @@
         "url": "https://www.bochk.com/tc/creditcard/promotions/offers/mf_2h26.html"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-05",
     "source_type": "official",
     "cat_rates": {
@@ -7936,55 +10572,6 @@
     "registration_note_zh": "📱 要用合資格卡（或已綁定嘅 BoC Pay+）喺 BoC Pay+ App、中銀香港 App 或推廣網頁登記一次；第二階段登記期 01/10/2026 10:00 至 30/11/2026 23:59，首 40,000 名，額滿即止；登記當月所屬階段起計",
     "registration_confirmed": true,
     "promo_url": "https://www.bochk.com/tc/creditcard/promotions/offers/mf_2h26.html"
-  },
-  {
-    "id": "p-dbs-compass",
-    "bank": "星展 DBS",
-    "bank_key": "dbs",
-    "issuer_type": "銀行",
-    "card": "DBS COMPASS VISA",
-    "card_id": "dbs-compass",
-    "card_type": "現金回贈卡",
-    "offer_type": "限時推廣",
-    "title": "COMPASS VISA 逢星期三超市 8%",
-    "categories": [
-      "超市",
-      "現金回贈"
-    ],
-    "summary_zh": "星期三超市單筆滿 HK$300 有 8%。",
-    "key_terms": [],
-    "caps": "每月首 HK$2,000",
-    "validity_text": "03/06/2026–30/12/2026",
-    "start_date": "2026-06-03",
-    "expiry_date": "2026-12-30",
-    "rebate_pct": 8,
-    "hkd_per_mile": null,
-    "welcome_value_hkd": null,
-    "welcome_miles": null,
-    "min_spend_hkd": null,
-    "annual_fee_hkd": null,
-    "annual_fee_note": null,
-    "fx_fee_pct": null,
-    "requires_registration": true,
-    "source_url": "https://www.dbs.com.hk/iwov-resources/pdf/creditcards/TnC_CV_SuperWed2026_zh_Jul-Dec26.pdf",
-    "source_label": "條款 PDF",
-    "extra_sources": [],
-    "last_checked": "2026-12-30",
-    "added_date": "2026-10-03",
-    "source_type": "official",
-    "cat_rates": {
-      "超市": 8
-    },
-    "rebate_cap_hkd": null,
-    "cap_period": null,
-    "min_spend_for_rate_hkd": null,
-    "registration_method": "app",
-    "registration_app": "DBS Card+",
-    "registration_url": null,
-    "registration_deadline": null,
-    "registration_note_zh": "📱 要先安裝 DBS Card+ App、登記帳戶並開啟「一扣即享」通知，簽賬後喺 App 撳「一扣即享」",
-    "registration_confirmed": true,
-    "promo_url": "https://www.dbs.com.hk/iwov-resources/pdf/creditcards/TnC_CV_SuperWed2026_zh_Jul-Dec26.pdf"
   },
   {
     "id": "p-dbs-subscription",
@@ -8034,7 +10621,7 @@
         "url": "https://www.dbs.com.hk/personal-zh/credit-cards/credit-cards/black-mc"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-05",
     "source_type": "official",
     "cat_rates": null,
@@ -8089,7 +10676,7 @@
         "url": "https://www.wewacard.com/wp-content/uploads/2026/09/WeWa-4-offer-2026-27-TC_C20260902.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": {
@@ -8146,7 +10733,7 @@
         "url": "https://mox.com/static/Mox_HKT_2026_Phone_of_the_Year_Promotion_TnCs.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": {
@@ -8205,7 +10792,7 @@
         "url": "https://www.americanexpress.com/zh-hk/benefits/offers/dining/hk-dining-offers/index.html"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -8276,7 +10863,7 @@
         "url": "https://www.primecredit.com/wp-content/uploads/2026/06/EarnMORE-Acq-_20260701_MKT_Web.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -8327,7 +10914,7 @@
     "source_url": "https://www.hkbea.com/html/tc/bea-unionpay-dual-currency-diamond-card.html",
     "source_label": "東亞銀聯雙幣鑽石卡產品頁",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-03",
     "source_type": "official",
     "cat_rates": null,
@@ -8404,7 +10991,7 @@
       }
     ],
     "added_date": "2026-11-11",
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "changes": [
       {
         "date": "2026-11-24",
@@ -8466,7 +11053,7 @@
         "url": "https://www.redhotoffers.hsbc.com.hk/media/yofjyhtm/2026redhotspendingrewards_mainlandchina_tnc_tc.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-06",
     "source_type": "official",
     "cat_rates": null,
@@ -8526,7 +11113,7 @@
         "url": "https://av.sc.com/hk/content/docs/hk-smartphone-limited-time-offer-tnc.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-07",
     "source_type": "official",
     "cat_rates": null,
@@ -8608,7 +11195,7 @@
     ],
     "promo_url": "https://www.bochk.com/tc/creditcard/promotions/offers/aavs202609.html",
     "source_type": "official",
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-09"
   },
   {
@@ -8667,7 +11254,7 @@
     ],
     "promo_url": "https://www.bochk.com/tc/creditcard/promotions/offers/gompq126.html",
     "source_type": "official",
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-09"
   },
   {
@@ -8726,7 +11313,7 @@
     ],
     "promo_url": "https://www.bochk.com/tc/creditcard/promotions/offers/tbklook2026.html",
     "source_type": "official",
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-09"
   },
   {
@@ -8766,7 +11353,7 @@
     "source_url": "https://www.aeon.com.hk/tc/privilege/promotion-ftf-0826.html",
     "source_label": "AEON 推廣頁（內附條款及細則）",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-10",
     "source_type": "official",
     "cat_rates": {
@@ -8840,7 +11427,7 @@
     "source_url": "https://www.aeon.com.hk/tc/privilege/promotion-klook-1026.html",
     "source_label": "AEON 推廣頁",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-13",
     "source_type": "official",
     "cat_rates": null,
@@ -8895,7 +11482,7 @@
     "source_url": "https://www.aeon.com.hk/tc/privilege/promotion_upi_0226.html",
     "source_label": "AEON 推廣頁（內附條款及細則）",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-14",
     "source_type": "official",
     "cat_rates": {
@@ -8982,7 +11569,7 @@
       }
     ],
     "source_type": "official",
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-15",
     "cat_rates": null,
     "rebate_cap_hkd": null,
@@ -9037,7 +11624,7 @@
       }
     ],
     "source_type": "official",
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-15",
     "cat_rates": null,
     "rebate_cap_hkd": 100,
@@ -9086,7 +11673,7 @@
         "url": "https://www.bochk.com/dam/boccreditcard/merchant/wot2026/wot_2026_oct-dec_tnc_tc.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-16",
     "source_type": "official",
     "cat_rates": null,
@@ -9143,7 +11730,7 @@
         "url": "https://www.bochk.com/dam/boccreditcard/merchant/cineart2026/tnc_tc.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-16",
     "source_type": "official",
     "cat_rates": null,
@@ -9197,7 +11784,7 @@
     "source_url": "https://www.aeon.com.hk/tc/privilege/promotion_purplejcb.html",
     "source_label": "AEON 推廣頁",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-16",
     "source_type": "official",
     "cat_rates": {
@@ -9261,7 +11848,7 @@
     "source_url": "https://www.dbs.com.hk/personal-zh/promotion/hanglungmalls",
     "source_label": "星展推廣頁",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-16",
     "source_type": "official",
     "cat_rates": null,
@@ -9313,7 +11900,7 @@
     "source_url": "https://www.asia.ccb.com/hongkong_tc/personal/credit_cards/promotions/aia_insurance/index.html",
     "source_label": "建行(亞洲)推廣頁",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-16",
     "source_type": "official",
     "cat_rates": null,
@@ -9359,7 +11946,7 @@
     "source_type": "official",
     "start_date": "2026-07-01",
     "added_date": "2026-10-17",
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "offer_type": "限時推廣",
     "id": "p-boc-upitravel",
     "bank": "中銀香港 BOCHK",
@@ -9414,7 +12001,7 @@
     "source_type": "official",
     "start_date": "2026-05-01",
     "added_date": "2026-10-17",
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "offer_type": "限時推廣",
     "id": "p-aeon-mcl",
     "bank": "AEON",
@@ -9478,7 +12065,7 @@
     "source_type": "official",
     "start_date": null,
     "added_date": "2026-10-17",
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "offer_type": "限時推廣",
     "id": "p-mox-trip",
     "bank": "Mox Bank",
@@ -9534,7 +12121,7 @@
     "source_type": "official",
     "start_date": "2026-09-15",
     "added_date": "2026-10-17",
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "offer_type": "限時推廣",
     "id": "p-hsbc-3hk",
     "bank": "滙豐 HSBC",
@@ -9594,7 +12181,7 @@
     ],
     "source_type": "official",
     "added_date": "2026-10-18",
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "requires_registration": true,
     "id": "p-boc-shkpyro",
     "bank": "中銀香港 BOCHK",
@@ -9645,7 +12232,7 @@
     "extra_sources": [],
     "source_type": "official",
     "added_date": "2026-10-18",
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "requires_registration": true,
     "id": "p-aeon-foodstory",
     "bank": "AEON",
@@ -9715,7 +12302,7 @@
     "source_label": "建行(亞洲)官方推廣頁",
     "source_type": "official",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-22",
     "cat_rates": null,
     "rebate_cap_hkd": 360,
@@ -9767,7 +12354,7 @@
     "source_label": "建行(亞洲)官方推廣頁",
     "source_type": "official",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-22",
     "cat_rates": null,
     "rebate_cap_hkd": 100,
@@ -9818,7 +12405,7 @@
         "url": "https://www.dbs.com.hk/personal-zh/credit-cards/dbs-cardplus/payntransfer"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-23",
     "source_type": "official",
     "cat_rates": null,
@@ -9886,7 +12473,7 @@
         "url": "https://www.redhotoffers.hsbc.com.hk/media/reda2xxc/2026-red-hot-shopping-special-sogo_tnc_tc.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-10-26",
     "source_type": "official",
     "cat_rates": {
@@ -9932,7 +12519,7 @@
     "source_type": "official",
     "start_date": "2026-10-30",
     "added_date": "2026-10-31",
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "offer_type": "限時推廣",
     "id": "p-boc-alipayhk",
     "bank": "中銀香港 BOCHK",
@@ -9979,7 +12566,7 @@
         "url": "https://www.dbs.com.hk/iwov-resources/pdf/creditcards/DBS-Visa-Insurance-TnC-202611-zh.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-11-01",
     "source_type": "official",
     "cat_rates": null,
@@ -10031,7 +12618,7 @@
     "annual_fee_note": null,
     "fx_fee_pct": null,
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-11-01",
     "source_type": "official",
     "cat_rates": null,
@@ -10083,7 +12670,7 @@
     "annual_fee_note": null,
     "fx_fee_pct": null,
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-11-01",
     "source_type": "official",
     "cat_rates": null,
@@ -10184,63 +12771,9 @@
         "url": "https://www.bochk.com/s/a/gooctopus"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-11-04",
     "changes": null
-  },
-  {
-    "id": "p-boc-tax",
-    "bank": "中銀香港 BOCHK",
-    "bank_key": "boc",
-    "issuer_type": "銀行",
-    "card": "中銀 指定信用卡",
-    "card_id": null,
-    "card_type": "不限／多款",
-    "offer_type": "限時推廣",
-    "title": "中銀信用卡交稅：Visa 現金回贈最高 HK$1,088；可另享早鳥／分期回贈",
-    "summary_zh": "21/10–30/12/2026，成功登記（首 24,000 名）後，累積合資格繳稅滿檔並另有合資格零售簽賬滿 HK$4,000：Visa 卡最高 HK$1,088（$20,000–49,999→$50；$50,000–99,999→$200；$100,000–199,999→$400；$200,000–299,999→$600；$300,000–499,999→$800；$500,000+→$1,088），其他卡最高 HK$400。21/10–20/12 繳稅滿 HK$100,000 可另享早鳥額外 HK$300。特選忠誠客戶（須收到指定邀請短訊）另有最高 HK$300。同一份官方條款亦包括：21/10–31/12 經電子渠道辦理 12 個月或以上月結單／網上繳費分期，新分期客戶最高 HK$3,200；以及用 BoC Pay+ 以轉數快繳稅／差餉滿 HK$10,000 送 HK$50 電子優惠券（名額 15,000）。優惠頁「五重賞高達 HK$4,988」未見官方加總表，以上為已核實分項。繳稅途徑：個人網上銀行／手機銀行、BoC Pay+ 或銀通「繳費易」；商業登記費及儲稅券唔計。回贈預計 2027年3月31日或之前入賬。",
-    "categories": [
-      "繳費／保險",
-      "現金回贈",
-      "分期"
-    ],
-    "key_terms": [
-      "須於 21/10 10:00 至 30/12 23:59 經 BoC Pay+、中銀香港 App、「中銀香港信用卡」微信或中銀香港網頁登記一次；名額首 24,000 名",
-      "交稅回贈須同時累積合資格零售簽賬滿 HK$4,000；Visa 最高 HK$1,088，其他卡最高 HK$400；交易須於 2027年1月6日或之前誌賬",
-      "早鳥額外 HK$300：21/10–20/12 繳稅滿 HK$100,000 兼零售滿 HK$4,000；特選忠誠客戶另有最高 HK$300（須收到指定邀請短訊）",
-      "官方優惠頁「五重賞高達 HK$4,988」未見加總表，唔好當成單一已核實總額；分期回贈（新客最高 HK$3,200）同 BoC Pay+ HK$50 券屬同一份條款內嘅分項推廣"
-    ],
-    "caps": "交稅回贈每位（身分證）最高 HK$1,088；登記名額 24,000；Pay+ 券名額 15,000、每人一次",
-    "validity_text": "交稅回贈及登記：2026年10月21日至12月30日（登記至當晚 23:59）；早鳥至 12月20日；分期回贈至 12月31日",
-    "start_date": "2026-10-21",
-    "expiry_date": "2026-12-30",
-    "rebate_pct": null,
-    "welcome_value_hkd": null,
-    "welcome_miles": null,
-    "min_spend_hkd": 20000,
-    "rebate_cap_hkd": 1088,
-    "cap_period": "推廣期",
-    "min_spend_for_rate_hkd": null,
-    "cat_rates": null,
-    "requires_registration": true,
-    "registration_method": "app",
-    "registration_app": "BoC Pay+／中銀香港 App",
-    "registration_url": null,
-    "registration_deadline": "2026-12-30",
-    "registration_note_zh": "📱 要經 BoC Pay+、中銀香港 App、「中銀香港信用卡」微信或中銀香港網頁登記（首 24,000 名），登記期至 30/12/2026 23:59",
-    "registration_confirmed": true,
-    "promo_url": "https://www.bochk.com/tc/creditcard/cip/statement_installment.html",
-    "source_url": "https://www.bochk.com/dam/boccreditcard/cisi/si-rebate-tnc-2026-t.pdf",
-    "source_label": "中銀官方條款 PDF",
-    "source_type": "official",
-    "extra_sources": [
-      {
-        "label": "中銀月結單分期／交稅推廣頁",
-        "url": "https://www.bochk.com/tc/creditcard/cip/statement_installment.html"
-      }
-    ],
-    "added_date": "2026-11-11",
-    "last_checked": "2026-12-30"
   },
   {
     "id": "p-aeon-suning",
@@ -10280,7 +12813,7 @@
     "source_url": "https://www.aeon.com.hk/tc/privilege/promotion-suning-1126.html",
     "source_label": "AEON 推廣頁（內附條款及細則）",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-11-10",
     "source_type": "official",
     "cat_rates": null,
@@ -10333,7 +12866,7 @@
     "source_url": "https://www.aeon.com.hk/tc/privilege/promotion-wechatpay-1126.html",
     "source_label": "AEON 推廣頁（內附條款及細則）",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-11-10",
     "source_type": "official",
     "cat_rates": null,
@@ -10398,7 +12931,7 @@
     "source_label": "Mox 官方推廣頁",
     "source_type": "official",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-11-06",
     "changes": null
   },
@@ -10454,7 +12987,7 @@
       }
     ],
     "added_date": "2026-11-11",
-    "last_checked": "2026-12-30"
+    "last_checked": "2026-12-31"
   },
   {
     "id": "p-hsbc-k11",
@@ -10498,7 +13031,7 @@
         "url": "https://www.redhotoffers.hsbc.com.hk/media/33zns1nd/2026_k11_tnc_tc.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-11-08",
     "source_type": "official",
     "cat_rates": null,
@@ -10549,7 +13082,7 @@
     "source_url": "https://www.redhotoffers.hsbc.com.hk/tc/offer/ecommerce/",
     "source_label": "滙豐最紅網上消費優惠",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-11-08",
     "source_type": "official",
     "cat_rates": null,
@@ -10610,7 +13143,7 @@
     "source_label": "大新官方推廣頁",
     "source_type": "official",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-11-09",
     "cat_rates": null,
     "rebate_cap_hkd": 100,
@@ -10663,7 +13196,7 @@
     "source_label": "建行(亞洲)官方推廣頁",
     "source_type": "official",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-11-09",
     "cat_rates": null,
     "rebate_cap_hkd": 300,
@@ -10717,7 +13250,7 @@
     "source_label": "建行(亞洲)官方推廣頁",
     "source_type": "official",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-11-09",
     "cat_rates": null,
     "rebate_cap_hkd": 380,
@@ -10770,7 +13303,7 @@
     "source_label": "建行(亞洲)官方推廣頁",
     "source_type": "official",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-11-09",
     "cat_rates": null,
     "rebate_cap_hkd": 320,
@@ -10824,7 +13357,7 @@
     "source_label": "建行(亞洲)官方推廣頁",
     "source_type": "official",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-11-09",
     "cat_rates": null,
     "rebate_cap_hkd": 1850,
@@ -10877,7 +13410,7 @@
     "source_label": "建行(亞洲)官方推廣頁",
     "source_type": "official",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-11-09",
     "cat_rates": null,
     "rebate_cap_hkd": 1290,
@@ -10933,7 +13466,7 @@
     "source_type": "official",
     "extra_sources": [],
     "added_date": "2026-11-11",
-    "last_checked": "2026-12-30"
+    "last_checked": "2026-12-31"
   },
   {
     "id": "p-ccb-oceanpark",
@@ -10981,7 +13514,7 @@
     "source_type": "official",
     "extra_sources": [],
     "added_date": "2026-11-11",
-    "last_checked": "2026-12-30"
+    "last_checked": "2026-12-31"
   },
   {
     "id": "p-hs-wot",
@@ -11028,7 +13561,7 @@
     "source_label": "恒生官方推廣頁",
     "source_type": "official",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-11-09",
     "cat_rates": null,
     "rebate_cap_hkd": 400,
@@ -11081,7 +13614,7 @@
     "source_label": "恒生官方推廣頁",
     "source_type": "official",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-11-09",
     "cat_rates": null,
     "rebate_cap_hkd": 620,
@@ -11187,7 +13720,7 @@
     "source_type": "official",
     "extra_sources": [],
     "added_date": "2026-11-13",
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "cat_rates": null,
     "rebate_cap_hkd": null,
     "cap_period": null,
@@ -11232,7 +13765,7 @@
     "source_url": "https://www.asia.ccb.com/hongkong_tc/personal/credit_cards/promotions/wintersnr/index.html",
     "source_label": "建行(亞洲)官方推廣頁（內附條款及細則）",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-11-17",
     "source_type": "official",
     "cat_rates": {
@@ -11295,7 +13828,7 @@
         "url": "https://www.redhotoffers.hsbc.com.hk/media/3m1fwlsa/tc_tc_2026-hsbc-winter-delight_261119.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-11-21",
     "source_type": "official",
     "cat_rates": {
@@ -11357,7 +13890,7 @@
         "url": "https://www.redhotoffers.hsbc.com.hk/media/2mvcadfg/tc_tc_2026-hsbc-online-tax-payment_261119.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-11-21",
     "source_type": "official",
     "cat_rates": null,
@@ -11416,7 +13949,7 @@
         "url": "https://www.hsbc.com.hk/zh-hk/credit-cards/use-your-card/spending-instalment/"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-11-21",
     "source_type": "official",
     "cat_rates": null,
@@ -11474,7 +14007,7 @@
         "url": "https://www.fubonbank.com.hk/resources/common/pdf/tnc_langham_c.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-11-21",
     "source_type": "official",
     "cat_rates": null,
@@ -11528,7 +14061,7 @@
     "source_url": "https://www.aeon.com.hk/tc/privilege/promotion-purple-midland-1126.html",
     "source_label": "AEON 官方推廣頁（內附條款及細則）",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-11-23",
     "source_type": "official",
     "cat_rates": null,
@@ -11581,7 +14114,7 @@
     "source_url": "https://www.aeon.com.hk/tc/privilege/promotion-purple-oaaeon-1126.html",
     "source_label": "AEON 官方推廣頁（內附條款及細則）",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-11-23",
     "source_type": "official",
     "cat_rates": null,
@@ -11634,7 +14167,7 @@
     "source_url": "https://www.aeon.com.hk/tc/privilege/promotion-waku-cswaku-1126.html",
     "source_label": "AEON 官方推廣頁（內附條款及細則）",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-11-24",
     "source_type": "official",
     "cat_rates": null,
@@ -11696,7 +14229,7 @@
         "url": "https://www.primecredit.com/credit-card/earnmore/"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-11-25",
     "source_type": "official",
     "cat_rates": null,
@@ -11770,7 +14303,7 @@
         "url": "https://av.sc.com/hk/content/docs/hk-ic2-tax-payment-promotion-tnc.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-11-26",
     "cat_rates": null,
     "rebate_cap_hkd": 3400,
@@ -11825,7 +14358,7 @@
     "source_url": "https://www.bochk.com/dam/boccreditcard/latestpromotions/gobill26/tnc_tc.pdf",
     "source_label": "條款 PDF",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-01",
     "source_type": "official",
     "cat_rates": {
@@ -11898,7 +14431,7 @@
         "url": "https://www.bochk.com/tc/creditcard/promotions/ts2022/pt2612.html"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-02",
     "changes": null
   },
@@ -11958,7 +14491,7 @@
         "url": "https://www.bochk.com/tc/creditcard/promotions/offers/mastertrip2026.html"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-02",
     "changes": null
   },
@@ -12024,7 +14557,7 @@
         "url": "https://mox.com/static/MOXMI26_Invitation_Code_Promotion_TnC.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-03",
     "changes": null
   },
@@ -12090,7 +14623,7 @@
         "url": "https://www.sc.com/hk/zh/credit-cards/cathay/"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-04",
     "changes": null
   },
@@ -12148,7 +14681,7 @@
         "url": "https://www.bochk.com/tc/creditcard/promotions/offers/bochkto2027.html"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-04",
     "changes": null
   },
@@ -12208,7 +14741,7 @@
         "url": "https://www.bochk.com/tc/creditcard/promotions/offers/diamante2026.html"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-04",
     "changes": null
   },
@@ -12265,7 +14798,7 @@
         "url": "https://www.bochk.com/tc/creditcard/promotions/offers/taobao2026.html"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-05",
     "cat_rates": null,
     "rebate_cap_hkd": 75,
@@ -12330,7 +14863,7 @@
         "url": "https://www.bochk.com/tc/creditcard/promotions/offers/cheersppl2026.html"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-07"
   },
   {
@@ -12388,7 +14921,7 @@
         "url": "https://www.bochk.com/tc/creditcard/promotions/offers/cheerspet2026.html"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-07"
   },
   {
@@ -12444,7 +14977,7 @@
     "source_label": "官方推廣頁及條款",
     "source_type": "official",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-07"
   },
   {
@@ -12497,7 +15030,7 @@
     "source_label": "官方推廣頁及條款",
     "source_type": "official",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-07",
     "changes": [
       {
@@ -12569,7 +15102,7 @@
         "url": "https://www.dahsing.com/card/wmm"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-09",
     "cat_rates": {
       "餐飲": 5,
@@ -12634,7 +15167,7 @@
         "url": "https://www.redhotoffers.hsbc.com.hk/tc/offer/broadway/"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-09",
     "cat_rates": {
       "購物": 6,
@@ -12697,7 +15230,7 @@
         "url": "https://www.redhotoffers.hsbc.com.hk/tc/offer/mannings/"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-09",
     "cat_rates": {
       "購物": 10,
@@ -12765,7 +15298,7 @@
         "url": "https://www.hkbea.com/pdf/Usage/OBP/2026NovDec/obp-si-example-tc.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-09",
     "cat_rates": null,
     "rebate_cap_hkd": null,
@@ -12823,7 +15356,7 @@
         "url": "https://www.bochk.com/tc/creditcard/promotions/offers/wingwah2612.html"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-10",
     "cat_rates": null,
     "rebate_cap_hkd": null,
@@ -12878,7 +15411,7 @@
         "url": "https://www.hsbc.com.hk/content/dam/hsbc/hk/tc/docs/credit-cards/cash-instalment-plan/ntc-promotional-tnc.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-11",
     "source_type": "official",
     "cat_rates": null,
@@ -12921,7 +15454,7 @@
         "url": "https://www.hangseng.com/content/dam/wpb/hase/rwd/personal/cards/spending-instalment/pdfs/SI_Normal_TC_promotion_tc.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-12",
     "cat_rates": null,
     "rebate_cap_hkd": 2350,
@@ -12982,7 +15515,7 @@
         "url": "https://www.hangseng.com/cms/emkt/pmo/grp05/p52/chi/index.html"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-12",
     "cat_rates": null,
     "rebate_cap_hkd": 2600,
@@ -13037,7 +15570,7 @@
     "source_label": "恒生 Visa 信用卡保費及日常繳費獎賞推廣頁（附條款）",
     "source_type": "official",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-12",
     "cat_rates": null,
     "rebate_cap_hkd": 3100,
@@ -13091,7 +15624,7 @@
     "source_label": "恒生 Trip.com 旅遊獎賞推廣頁（附條款）",
     "source_type": "official",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-12",
     "cat_rates": null,
     "rebate_cap_hkd": null,
@@ -13144,7 +15677,7 @@
     "source_label": "恒生 Mastercard × KKday 推廣頁（附條款）",
     "source_type": "official",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-12",
     "cat_rates": null,
     "rebate_cap_hkd": null,
@@ -13246,7 +15779,7 @@
         "url": "https://www.bochk.com/tc/creditcard/promotions/offers/mcxb.html"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-15",
     "changes": null
   },
@@ -13307,7 +15840,7 @@
         "url": "https://www.dahsing.com/html/tc/credit_card/latest_offers/hit.html"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-15",
     "changes": null
   },
@@ -13369,7 +15902,7 @@
         "url": "https://www.primecredit.com/credit-card/"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-15",
     "changes": null
   },
@@ -13430,7 +15963,7 @@
         "url": "https://www.dahsing.com/html/tc/credit_card/card_products/co_brand/ana_card.html"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-16",
     "changes": null
   },
@@ -13485,7 +16018,7 @@
     "source_label": "AEON 官方推廣頁及條款",
     "source_type": "official",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-16",
     "changes": null
   },
@@ -13545,7 +16078,7 @@
         "url": "https://www.primecredit.com/credit-card/"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-17",
     "changes": null
   },
@@ -13606,7 +16139,7 @@
         "url": "https://www.hsbc.com.hk/zh-hk/credit-cards/products/unionpay-dual-currency-diamond/"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-17",
     "changes": null
   },
@@ -13662,7 +16195,7 @@
     "source_label": "中銀香港推廣頁（內附條款及細則）",
     "source_type": "official",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-21",
     "changes": null
   },
@@ -13726,7 +16259,7 @@
         "url": "https://www.citibank.com.hk/chinese/credit-cards/"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-23",
     "changes": null
   },
@@ -13739,12 +16272,12 @@
     "card_id": null,
     "card_type": "不限／多款",
     "offer_type": "限時推廣",
-    "title": "AEON「升級AEON積分獎賞」節日積分獎賞限時搶：積分換領低至 25 折",
+    "title": "AEON「升級AEON積分獎賞」節日積分獎賞限時搶：100 積分起換領",
     "categories": [
       "購物",
       "生活"
     ],
-    "summary_zh": "24/12/2026–6/1/2027（連續 2 週）：AEON 信用卡客戶登入「AEON HK」或「AEON Mobile」App 積分獎賞，以積分限時換領指定獎賞。第一週 24/12–30/12/2026（24/12 上午 10 時開放換領）：AEON 吉之島環保袋（價值 HK$50）3,000 分（＝HK$12，低至 25 折，綁定賬戶限定）；AEON HK$100 電子購物禮券 7,500 分（＝HK$30，低至 3 折，綁定賬戶限定，有效期至 28/2/2027）；KOMEDA'S Coffee 咖啡套券 8 杯（價值 HK$270）25,000 分（＝HK$100，低至 4 折，綁定賬戶限定）；OK 便利店 HK$20 電子現金券 2,500 分（＝HK$10，低至 5 折，綁定賬戶限定）；海洋公園成人標準電子入場門票（價值 HK$1,076）買 1 送 1，500 分 + HK$536（＝HK$538，有效期至 31/1/2027）；鴻福堂自家涼茶電子禮券（價值 HK$30）3,750 分（＝HK$15，低至 5 折）；Lady M HK$100 電子禮券 15,000 分（＝HK$60，低至 6 折）；奇華餅家臘腸電子禮券 4 條（價值 HK$98）15,000 分（＝HK$60，低至 65 折）。第二週 31/12/2026–6/1/2027 獎賞尚未公佈（密切期待）。部分獎賞只限已將 AEON 信用卡賬戶與 AEON 會員卡賬戶綁定嘅客戶。每個合資格賬戶每項獎賞只限換領 1 件（海洋公園獎賞除外）；數量有限，換完即止。積分價值按 100,000 AEON 積分換 HK$400 回贈之比例計算。",
+    "summary_zh": "24/12/2026–6/1/2027（連續 2 週）：AEON 信用卡客戶登入「AEON HK」或「AEON Mobile」App 積分獎賞，以積分限時換領指定獎賞。第二週 31/12/2026–6/1/2027（31/12 上午 10 時香港時間開放換領）：ITSU 冰涼舒緩眼膜（4 片裝，價值 HK$49）100 分（＝HK$0.4，綁定賬戶限定）；AEON HK$100 電子購物禮券 7,500 分（＝HK$30，低至 3 折，綁定賬戶限定，有效期至 28/2/2027）；卡通保溫瓶（500 毫升，價值 HK$350）12,500 分（＝HK$50，15 折，綁定賬戶限定）；購物車（AEON STYLE 版，價值 HK$99）8,500 分（＝HK$34，35 折，綁定賬戶限定）；海洋公園成人標準電子入場門票（價值 HK$1,076）買 1 送 1，500 分 + HK$536（＝HK$538，有效期至 31/1/2027）；KFC HK$20 電子現金券 2,500 分（＝HK$10，低至 5 折）；Paul Lafayet HK$20 電子現金禮券 2,500 分（＝HK$10，低至 5 折）；Klook HK$100 電子券 20,000 分（＝HK$80，8 折）。第一週 24/12–30/12/2026 已完結。部分獎賞只限已將 AEON 信用卡賬戶與 AEON 會員卡賬戶綁定嘅客戶。推廣條款：每個合資格賬戶每週每項獎賞限換領 1 件；換領步驟另寫明每人每項綁定獎賞限兌換 1 份（海洋公園獎賞除外）。數量有限，換完即止。積分價值按 100,000 AEON 積分換 HK$400 回贈之比例計算。",
     "key_terms": [
       "推廣期：2026年12月24日至2027年1月6日；第一週 2026年12月24日至30日（12月24日上午10時開放換領），第二週 2026年12月31日至2027年1月6日（獎賞密切期待）",
       "部分獎賞只限綁定賬戶：須將 AEON 信用卡賬戶與 AEON 會員卡賬戶綁定",
@@ -13780,9 +16313,18 @@
     "source_label": "AEON 官方推廣頁",
     "source_type": "official",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-23",
-    "changes": null
+    "changes": [
+      {
+        "date": "2026-12-31",
+        "field": "other",
+        "old_zh": "每個合資格賬戶每項獎賞限換領 1 件",
+        "new_zh": "每個合資格賬戶每週每項獎賞限換領 1 件",
+        "source_url": "https://www.aeon.com.hk/tc/privilege/promotion-aeon-bonus-point.html",
+        "note_zh": "同頁換領步驟仍寫明每人每項綁定獎賞限兌換 1 份（海洋公園獎賞除外）。"
+      }
+    ]
   },
   {
     "id": "p-ccb-mixcsz-2702",
@@ -13831,7 +16373,7 @@
     "source_label": "建行(亞洲)官方推廣頁（內附條款及細則）",
     "source_type": "official",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-24",
     "cat_rates": null,
     "rebate_cap_hkd": null,
@@ -13852,7 +16394,7 @@
         "url": "https://v.icbc.com.cn/userfiles/resources/icbc/haiwai/asia/download/tc/2026/wechat_pay_hk_instant_dis_tnc_2612_tc.pdf"
       }
     ],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-29",
     "source_type": "official",
     "cat_rates": null,
@@ -13936,7 +16478,7 @@
     "source_url": "https://www.asia.ccb.com/hongkong_tc/personal/credit_cards/promotions/wechatpayhk-to/index.html",
     "source_label": "建行(亞洲)官方推廣頁及條款",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-29",
     "source_type": "official",
     "cat_rates": null,
@@ -13989,7 +16531,7 @@
     "source_url": "https://www.aeon.com.hk/tc/privilege/promotion-ftf-0826.html",
     "source_label": "AEON 推廣頁（內附條款及細則）",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-30",
     "source_type": "official",
     "cat_rates": {
@@ -14047,7 +16589,7 @@
     "source_url": "https://www.aeon.com.hk/tc/privilege/promotion_upi_0226.html",
     "source_label": "AEON 推廣頁（內附條款及細則）",
     "extra_sources": [],
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "added_date": "2026-12-30",
     "source_type": "official",
     "cat_rates": {
@@ -14065,5 +16607,64 @@
     "registration_confirmed": true,
     "promo_url": "https://www.aeon.com.hk/tc/privilege/promotion_upi_0226.html",
     "changes": null
+  },
+  {
+    "id": "p-hsbc-cny-food-2702",
+    "bank": "滙豐 HSBC",
+    "bank_key": "hsbc",
+    "issuer_type": "銀行",
+    "card": "滙豐信用卡",
+    "card_id": null,
+    "card_type": "不限／多款",
+    "offer_type": "限時推廣",
+    "title": "滙豐最紅佳節禮遇 – 賀年食品：美心、翠園、東海堂指定產品 7 折",
+    "categories": [
+      "購物",
+      "餐飲",
+      "生活"
+    ],
+    "summary_zh": "16/12/2026–31/1/2027：憑滙豐信用卡喺香港美心、翠園（美心中菜）、東海堂買指定賀年食品享 7 折；用滙豐 Reward+「獎賞錢」換購指定商戶禮券低至 58 折（視乎持卡年期）。半島精品店 26/12/2026–15/2/2027 指定產品 9 折；港島香格里拉、九龍香格里拉及香港嘉里酒店指定產品 8 折（各商戶期限不同）。",
+    "key_terms": [
+      "折扣只適用於指定產品；電子錢包交易（包括增值電子錢包）唔計",
+      "除特別聲明外，不可與其他折扣或優惠同時使用；數量有限，售完即止",
+      "實體禮券換購期 16/12/2026–8/1/2027；每件禮券最少須使用 $10「獎賞錢」，餘額以合資格信用卡支付",
+      "港島香格里拉至 4/2/2027；九龍香格里拉至 3/2/2027（消費滿 HK$1,000，指定產品低至 75 折）；香港嘉里酒店至 5/2/2027（消費滿 HK$800，指定產品低至 75 折）",
+      "半島精品店只限門市及指定滙豐信用卡：HSBC Privé、滙豐卓越理財信用卡、Visa Signature、Red、白金 Visa、easy、EveryMile、Green 及 Pulse"
+    ],
+    "caps": null,
+    "validity_text": "2026年12月16日至2027年2月15日（個別商戶期限不同）",
+    "start_date": "2026-12-16",
+    "expiry_date": "2027-02-15",
+    "rebate_pct": null,
+    "hkd_per_mile": null,
+    "welcome_value_hkd": null,
+    "welcome_miles": null,
+    "min_spend_hkd": null,
+    "annual_fee_hkd": null,
+    "annual_fee_note": null,
+    "fx_fee_pct": null,
+    "requires_registration": false,
+    "source_url": "https://www.redhotoffers.hsbc.com.hk/tc/offer/cny-pudding-promotion-update/",
+    "source_label": "滙豐最紅佳節禮遇推廣頁",
+    "extra_sources": [
+      {
+        "label": "最紅佳節禮遇 – 賀年食品條款及細則（PDF）",
+        "url": "https://www.redhotoffers.hsbc.com.hk/media/mahkiikh/2026redhotfestiverewards_chinesenewyeardelicacies_tnc_tc.pdf"
+      }
+    ],
+    "last_checked": "2026-12-31",
+    "added_date": "2026-12-31",
+    "source_type": "official",
+    "cat_rates": null,
+    "rebate_cap_hkd": null,
+    "cap_period": null,
+    "min_spend_for_rate_hkd": null,
+    "registration_method": null,
+    "registration_app": null,
+    "registration_url": null,
+    "registration_deadline": null,
+    "registration_note_zh": "📱 於商戶直接購買指定產品無須登記；禮券換購須經滙豐 Reward+ App",
+    "registration_confirmed": true,
+    "promo_url": "https://www.redhotoffers.hsbc.com.hk/tc/offer/cny-pudding-promotion-update/"
   }
 ]
